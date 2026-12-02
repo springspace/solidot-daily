@@ -1,62 +1,56 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Mon, 30 Nov 2026 22:01:09 +0000</lastBuildDate><item><title>【Solidot 日报】2026年11月30日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 02 Dec 2026 06:35:14 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月02日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86024" target="_blank"&gt;Google 因违规暂停比利时的数据中心项目建设&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Google 暂停了比利时 Farciennes 的数据中心项目建设，当地政府称该项目属于违规建设。当地政府发言人 Nicolas Yernaux 称，Google 未取得相应的规划许可，属于严重违规。Google 在一份声明中表示：“我们在比利时开展业务超过 15 年，始终致力于遵守当地法律。”据当地媒体报道，Google 试图将其拟建的冷却系统从风冷改为从附近的 Sambre 河取水的冷却方式。地区官员拒绝了这一申请，但施工仍在继续，引起了当地居民和环保组织的担忧。比利时绿色和平组织的 Joeri Thijs 表示：“ Google 在没有许可的情况下继续施工，这是对环境、当地居民以及法律的不尊重。”
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86036" target="_blank"&gt;洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Kelanic 在 AI 专题会议上透露，学区在学年初已在配发给学生设备上禁用了 Google AI 模式，教育工作者和教职工仍可使用该功能。他表示：我们将此视为 AI 在教育套件中的深度嵌入。如果官员裁定这一变化不符合学区的优先事项，学区也并非必须用 Google 产品不可。我们有其它选择，我们可以在一夜之间更改默认搜索引擎。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86025" target="_blank"&gt;B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GCC）会导致技嘉英伟达显卡的游戏性能下降。网友团队发现卡顿问题与 GCC 软件实现的 RGB 灯效同步发生。问题是在英伟达驱动 Nvidia Game Ready Driver 595.71 释出后出现的，该版本驱动修复了游戏《The Ascent》中的一个问题，但也干扰了 GCC 控制 RGB 灯效的 GPU MCU 通信管线。网友团队利用 AI 工具对 GCC 应用进行了逆向工程，开发出一种迂回方案，成功解决了主显卡驱动与 RGB 灯效控制之间的冲突。当该团队将问题及其解决方案反馈给技嘉中国时，对方回复称由于 GCC 收到的投诉实在太多，技嘉已开除了整个 GCC 开发团队。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86037" target="_blank"&gt;由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发者会递交大量 Demo。Valve 表示正投入更多时间进行改进，但这些措施无法在 2 月前准备就绪。Valve 还将增聘人员应对激增的审核。Valve 没有在公告里提及生成式 AI，但生成式 AI 显然是其新游戏激增的主要原因。2026 年 10 月的新品节包含了 7240 款游戏，其中很多都使用了 AI。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86026" target="_blank"&gt;全世界 20 年内净减少 1.77 亿公顷天然林&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温带主要是天然林被人工林所取代。森林砍伐和森林退化导致地上生物量分别亏损 170 亿吨和 50 亿吨。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86038" target="_blank"&gt;亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS Quick 才能使用它们。用户还可以将微软 Word、Excel 和 PowerPoint 文件导入到亚马逊的对应应用中，也能导出为微软的文件格式。Quick Docs 将于 12 月开启预览，之后开放给更多用户；Quick Sheets 和 Quick Slides 则计划于 2027 年 1 月开启预览。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86027" target="_blank"&gt;RuneScape 用户密码泄露&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                网游《RuneScape》开发商 Jagex 披露其系统遭到未经授权的访问，玩家的电邮、哈希密码和身份验证令牌泄露。Jagex 未披露有多少玩家受到影响。《RuneScape》系列游戏有逾 3 亿玩家账号。Jagex 称玩家游戏数据和支付信息等敏感信息未泄露。在发现遭到入侵之后，Jagex 短暂关闭了游戏服务器，重置了所有账户的登录身份验证令牌。它建议玩家修改密码（复用密码的账号一并修改），重新设置多因素身份验证，警惕发送至其注册邮箱的可疑邮件。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86040" target="_blank"&gt;Anthropic 模型在基于格的后量子算法中发现弱点&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86028" target="_blank"&gt;微软将弃用其 Telnet 应用&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。传统 Telnet 会话所传输的数据并未加密，账号和密码等敏感数据容易会被窃听，因此很多服务器都会屏蔽 Telnet 服务。Telnet 已被 PowerShell 和 PuTTY 等工具所取代。微软 Windows 从 Vista 起不再默认安装 Telnet 客户端，而是作为一种可选组件提供给用户。微软未说明何时将 Telnet 客户端从 Windows 中彻底移除，它只是表示将在未来的 Windows 版本中移除 telnet.exe。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86041" target="_blank"&gt;牛津的 2026 年年度单词是 slopaganda&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了对 AI 在塑造影响力上日益增加的担忧。该单词的使用频率过去一年增长了 1300%。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86029" target="_blank"&gt;韩国交易所上市信息公示系统被入侵&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                韩国交易所发布公告称，交易所上市信息公示系统本月 27 日前后被植入恶意代码，导致该所登记保存的部分个人信息泄露。此次泄露的信息包括姓名、公司电话号码，共涉及 138 人。韩国交易所得知情况后，立即切断相关访问途径，并对系统漏洞进行检查，同时通过电子邮件等方式逐一通知受害人员。上市信息公示系统是上市公司录入并提交重大经营事项（如财报、增资、并购等）的专用渠道，这些信息在正式向市场公开前会先经由此系统处理。该系统存储着上市公司信息披露负责人的账户信息。此次被植入恶意代码被视为交易所安全管理存在漏洞的证据。韩国交易所称已从源头上排除了损害波及交易及结算系统的可能性，理由是这些系统之间有严格的物理隔离。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86042" target="_blank"&gt;中餐进入非遗名单&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86030" target="_blank"&gt;新百伦日本逾 370 万客户信息泄露&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。泄露的数据包括客户号码、性别、出生日期、所购商品名称以及哈希处理过的电邮地址。新百伦称哈希数据无法解密，但未披露使用的哈希算法。它将直接通过电子邮件联系受影响的客户，并提醒客户：公司绝不会通过电话、电子邮件、短信等通讯方式索要银行账户信息、信用卡信息、PIN 码、验证码、密码或此类敏感信息。它建议客户警惕冒充新百伦的钓鱼邮件。KARTE 的安全事故影响了日本的 570 家企业。
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86043" target="_blank"&gt;Google 宣布扩大短信验证以解锁被封禁的账号&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86031" target="_blank"&gt;加纳金融系统在遭网络攻击后限制取款&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。央行以及网络安全部门表示正在评估局势，致力于恢复各项服务。银行已被要求延长营业时间，以缓解金融机构所面临的压力。受网络攻击影响，数字支付服务中断数日，很多客户无法访问其账户。央行表示，客户资金未遭到篡改，各银行正在密切监控所有交易。
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86044" target="_blank"&gt;猛禽能猎杀重达 20 公斤的成年狒狒&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。2026 年 6 月研究团队发现了一只更大的有猛禽抓取痕迹的狒狒遗骸，其体重估计有 26.2 公斤。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86032" target="_blank"&gt;罕见基因突变对身高影响最多高达 17 厘米&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。为系统探究罕见突变对身高的作用，研究团队收集了 140 万成年人的测序数据与身高信息，重点分析了 DNA 的蛋白质编码区，并通过一系列测试，找出身高与常见及罕见基因突变之间的非随机关联。通过分析，团队在 207 个基因中发现了罕见突变，平均而言，这些突变与约 2 厘米的身高变化相关。他们还识别出 17 个对身高有极其显著影响的基因，这些基因的变异均会导致蛋白质丧失功能。在这项研究中，有 700 多人至少携带一种此类“功能丧失型”变异。携带这类变异的人，平均比不携带者高或矮约 9 厘米。其中影响最强烈的包括：ACAN 基因变异使身高降低 17 厘米，FBN1 基因变异使身高增加 11 。这些效应的量级，是大多数已知身高相关基因的 50 倍以上。
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86045" target="_blank"&gt;室内环境富含微塑料和纳米塑料&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识到，他们在自家中所接触到的塑料颗粒含量如此之高。既是塑料瓶常见成分，也广泛应用于纺织纤维的 PET（聚对苯二甲酸乙二醇酯）存在于 99.5% 的灰尘样本中，占所检测到的塑料总质量的 80%。分析显示，平均每天每平方米灰尘中会沉降 35 微克的微塑料颗粒，部分情况下会超过 500 微克。这意味着家庭生活空间中每平方米每年因室内灰尘而产生的微塑料和纳米塑料总量可达近 13 克，极端情况下甚至高达 200 克。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86033" target="_blank"&gt;Signal 将阻止 AI 助手通过屏幕读取消息&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 AI 助手读取屏幕内容。在 Android 上，Signal 采取的应对措施是当 AI 助手首次尝试读取 Signal 屏幕内容时，自动开启屏幕安全（Screen security）功能。由于 Android 生态差异，不是所有 Android 手机能获得防屏幕读取保护。此外用户需要将 Signal 更新至 v8.35.1 或更高版本。在 iPhone 上，如果运行 iOS 27 和 Signal 8.37 或更高版本，那么 Block Siri AI 功能默认启用了。该功能会阻止在应用内进行截屏或录屏，在 App Switcher 中隐藏该应用。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-11-30</guid><pubDate>Mon, 30 Nov 2026 22:01:09 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-02</guid><pubDate>Wed, 02 Dec 2026 06:35:14 +0000</pubDate></item></channel></rss>
