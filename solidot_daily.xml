@@ -1,56 +1,80 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 02 Dec 2026 06:35:14 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月02日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Thu, 03 Dec 2026 11:00:33 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月03日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86036" target="_blank"&gt;洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Kelanic 在 AI 专题会议上透露，学区在学年初已在配发给学生设备上禁用了 Google AI 模式，教育工作者和教职工仍可使用该功能。他表示：我们将此视为 AI 在教育套件中的深度嵌入。如果官员裁定这一变化不符合学区的优先事项，学区也并非必须用 Google 产品不可。我们有其它选择，我们可以在一夜之间更改默认搜索引擎。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86054" target="_blank"&gt;13% 的肺癌患者从未吸过烟&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                对美国 2023 年新确诊的 18 岁及以上肺癌成年患者的分析显示，13% 的患者从未吸过烟。2023 年有 106,029 名患者新确诊肺癌，平均年龄 69.1 岁，女性 54,514 人，男性 51,515 人，西裔 4,583 人，非西的亚裔 3,964 人，非西黑人 12,191 人，非西白人 83,284 人，从未吸烟者有 14,146 人（占 13.3%），既往吸烟者有 51,386 人，当前吸烟者 40,497 人。从未吸烟的女性患者有 9,589 人，远多于男性的 4,557 人，其中亚裔女性患者有  77.9%  的人从未吸烟，比例最高。从未吸烟者更可能居住在大型的都市地区，PM2.5 水平也可能更高。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86037" target="_blank"&gt;由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发者会递交大量 Demo。Valve 表示正投入更多时间进行改进，但这些措施无法在 2 月前准备就绪。Valve 还将增聘人员应对激增的审核。Valve 没有在公告里提及生成式 AI，但生成式 AI 显然是其新游戏激增的主要原因。2026 年 10 月的新品节包含了 7240 款游戏，其中很多都使用了 AI。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86055" target="_blank"&gt;在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86038" target="_blank"&gt;亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS Quick 才能使用它们。用户还可以将微软 Word、Excel 和 PowerPoint 文件导入到亚马逊的对应应用中，也能导出为微软的文件格式。Quick Docs 将于 12 月开启预览，之后开放给更多用户；Quick Sheets 和 Quick Slides 则计划于 2027 年 1 月开启预览。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86056" target="_blank"&gt;教师在帮助学生解难题上优于 AI&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出答案，而是引导学生自行思考解决问题。结果显示，使用 AI 的学生投入的精力明显多于在人类教师指导下的学生；依赖网络搜索的学生则感到压力更大，尝试解答的题目数量也较少。实验结束时，人类教师辅导组仅有 5.8% 的学生表示感到有压力；AI 组学生有 19.2% 感到有压力，网络搜索组学生则高达 32%。研究显示，AI 聊天机器人像一位不知疲倦的数字教练，不断督促学生继续钻研，但未能显著减轻解题过程中的挣扎感。相比之下人类教师擅长提供“支架式（scaffolding）”教学：在学生遇到困难时给予针对性指导，随着学生自信心的增强而逐渐减少干预。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86040" target="_blank"&gt;Anthropic 模型在基于格的后量子算法中发现弱点&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86057" target="_blank"&gt;全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存在数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下，如此强度的厄尔尼诺事件被认为是两千年一遇。但目前的气候下它正变成约 300 年一遇的事件，且随着地球持续暖化，其发生的可能性也在持续增加。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86041" target="_blank"&gt;牛津的 2026 年年度单词是 slopaganda&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了对 AI 在塑造影响力上日益增加的担忧。该单词的使用频率过去一年增长了 1300%。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86058" target="_blank"&gt;玩家在 Steam 上减少原价购买游戏&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购买游戏的 31% 用户中，其中 57% 是出于便利性，45% 是为了避免遭遇诈骗或购买到假激活码。近半数用户表示，如果其它平台能提供更低的价格，他们愿意考虑转向这些平台。调查还显示，94% 的用户在购买游戏前都会先到 Steam 查询价格。当游戏没有促销时，仅有 16% 的用户会选择原价购买；29% 会等打折，18% 则会转向第三方商店寻找价格更低的激活码。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86042" target="_blank"&gt;中餐进入非遗名单&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86059" target="_blank"&gt;小行星 Bennu 发现含磷化合物&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                研究人员在小行星贝努(Bennu)的样本中发现生命分子的关键组成部分——含磷化合物，为其可能形成过程提供了证据。研究结果表明，这些化合物可能是通过贝努行星体上的地质过程形成。含磷化合物常见于地球上的有机分子中，包括ATP(三磷酸腺苷)、DNA(脱氧核糖核酸)中的核酸、磷脂。其广泛存在表明，这些化合物早在生命起源之前就已大量出现，提示它们是在地球上产生或来自地外。之前很少在小行星这类地外天体上检测到这些含磷化合物。研究人员分析了从贝努带回的样本，发现了含磷有机化合物磷酸酯。在实验室开展的实验表明，将含有无机磷酸盐和甲醇的溶液加热并处理后，可以生成磷酸甲酯。论文作者认为，这些化合物很可能源于水流体与贝努母体上矿物的相互作用，随后的蒸发则助其保存。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86043" target="_blank"&gt;Google 宣布扩大短信验证以解锁被封禁的账号&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86060" target="_blank"&gt;NSA 建议立即转向后量子加密&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86044" target="_blank"&gt;猛禽能猎杀重达 20 公斤的成年狒狒&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。2026 年 6 月研究团队发现了一只更大的有猛禽抓取痕迹的狒狒遗骸，其体重估计有 26.2 公斤。
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86062" target="_blank"&gt;币安律师通过小额比特币支付向黑客递交法庭命令&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文件。在 23,444 个接收地址中，有 22,122 个（约占 94%）此前未持有任何比特币；其余 1,322 个地址仍有余额。黑客盗取的比特币仍有 18,270 枚 BTC 未动用，价值约 11 亿美元。币安律师向每个地址转发了 294-546 satoshi（比特币最小单位），价值约为 18-33 美分。所有交易的成本不到十分之一枚比特币——支付金额与网络手续费合计约为 5800 美元。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86045" target="_blank"&gt;室内环境富含微塑料和纳米塑料&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识到，他们在自家中所接触到的塑料颗粒含量如此之高。既是塑料瓶常见成分，也广泛应用于纺织纤维的 PET（聚对苯二甲酸乙二醇酯）存在于 99.5% 的灰尘样本中，占所检测到的塑料总质量的 80%。分析显示，平均每天每平方米灰尘中会沉降 35 微克的微塑料颗粒，部分情况下会超过 500 微克。这意味着家庭生活空间中每平方米每年因室内灰尘而产生的微塑料和纳米塑料总量可达近 13 克，极端情况下甚至高达 200 克。
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86063" target="_blank"&gt;OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提供了总计约 4100 万美元的资助。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-02</guid><pubDate>Wed, 02 Dec 2026 06:35:14 +0000</pubDate></item></channel></rss>
+            
+            &lt;li&gt;
+                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86064" target="_blank"&gt;《堡垒之夜》支持 Linux&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒之夜》。目前支持的 Linux 发行版包括 Bazzite、CachyOS、Fedora、Omarchy 和 Ubuntu。Linux 版本的反作弊实现无需安装内核模块，而是依靠现有的 Linux 内核安全特性、eBPF 逻辑以及系统服务。由于需要安全启动（Secure Boot），Steam Deck 和 Steam Machine 尚不支持该反作弊功能。Epic Games 称，球现在在 Valve 那边了。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;11. &lt;a href="https://www.solidot.org/story?sid=86065" target="_blank"&gt;科学家发现能抑制食欲的新物质&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。寻找不依赖传统通路、且副作用更少的新机制，一直是代谢研究的重要方向。发表在《细胞》（Cell）杂志上的一项研究识别出一种此前未被报道的生物活性短肽 BRP3。在小鼠实验中，BRP3 能快速、剂量依赖性地抑制摄食并减轻体重，同时不会引发条件性味觉厌恶或明显的镇静、运动抑制等不良反应，展现出与 GLP-1 不同的神经机制。研究发现，在饮食诱导肥胖的小鼠中，注射 BRP3后 半小时内，进食量比对照组少了约一半，进食的次数没有明显变化。与此同时，研究人员也观察到，外周注射 BRP3 会减慢胃排空。在一项为期 15 天的实验中，饮食诱导肥胖的小鼠使用 BRP3 后体重下降约 10%，使用司美格鲁肽后下降约 15%，两者联用则下降约 20%。目前研究人员还没有找到 BRP3 的受体，也不清楚人体自身产生的 BRP3 在日常食欲调节中扮演什么角色。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;12. &lt;a href="https://www.solidot.org/story?sid=86066" target="_blank"&gt;Steam 11 月发行游戏逾半数使用生成式 AI&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;13. &lt;a href="https://www.solidot.org/story?sid=86067" target="_blank"&gt;中国游戏市场收入今年预计突破 3700 亿&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰富的个性化体验。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-03</guid><pubDate>Thu, 03 Dec 2026 11:00:33 +0000</pubDate></item></channel></rss>
