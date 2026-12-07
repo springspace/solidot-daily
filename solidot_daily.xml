@@ -1,20 +1,86 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Sun, 06 Dec 2026 17:40:41 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月06日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Mon, 07 Dec 2026 22:32:26 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月07日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86089" target="_blank"&gt;Linux 5.x 系列内核终止支持&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和  5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器  ksmbd，修正 XFS 文件系统的 2038 年问题，支持将内存页迁移至持久内存，等等。两个 LTS 版本都于 2026 年 12 月 1 日释出最后一个版本，之后停止更新。剩下的四个仍然维护的 LTS 版本都属于 Linux 6.x 系列：Linux 6.1 LTS、Linux 6.6 LTS、Linux 6.12 LTS 和 Linux 6.18 LTS。Linux 7.x 系列即将迎来第一个 LTS 版本。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86092" target="_blank"&gt;长三角多地刷新 12 月最高气温纪录&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                长三角多地上周末接连刷新 12 月最高气温纪录，其中浙江多地气温突破 30 摄氏度。浙江上周六（12 月 5 日）共有 40 个县（市、区）创下当地 12 月最高气温纪录，其中安吉以 30 摄氏度打破全省 12 月最高气温纪录；这一纪录仅维持一天，就被周日录得 31.7 摄氏度的松阳刷新。杭州上周六以 27.1 摄氏度的气温打破尘封 58 年的 12 月最高气温纪录，周日中午主城区气温进一步攀升至 30.7 摄氏度。上海徐家汇气象站周日也录得 26.7 摄氏度的最高气温，打破前一天刚创下的 25.2 摄氏度纪录，成为该站有气象记录以来 12 月气温最高的一天。此前 12 月的上海最高气温极值为 24.1 摄氏度，出现在 1921 年 12 月 16 日。在接连刷新高温纪录后，长三角地区将迎来大幅降温。预计到星期三（9日）上午，中东部大部地区将降温 6-10 摄氏度。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86090" target="_blank"&gt;考古学家称发现亚历山大大帝的陵墓&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比伦去世后，其遗体经防腐处理被运往亚历山大港，最终安葬于 Soma。该陵墓建筑群之后还容纳了后来统治埃及的托勒密王朝的皇家陵墓。亚历山大的具体安葬地点一直未被现代研究人员发现。埃及旅游与文物部认为，考古学家发现的一座大型石质建筑可能是 Soma​​ 的一部分。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86093" target="_blank"&gt;MH370 搜寻工作重启&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                失踪十二年的马航 MH370 航班的搜寻工作于周日重新启动。从吉隆坡飞往北京的 MH370 航班于 2014 年 3 月 8 日失踪，当时机上有 239 人。受害者家属希望其失踪之谜最终能解开。此前的多次搜寻尝试均告失败。最新的搜寻工作由美国海洋勘探公司 Ocean Infinity 主导。Ocean Infinity 与马来西亚政府签署了一份“无发现不收费”的协议，Ocean Infinity 只有在找到飞机残骸后才能获得 7000 万美元的报酬。马来西亚政府让该公司在 2027 年 6 月 30 日前完成搜寻工作。此次搜寻范围覆盖了南印度洋一片 1.5 万平方公​​里的区域。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86091" target="_blank"&gt;ESA 寻求启动自己的载人航天计划&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧洲本土发射欧洲宇航员的能力。ESA 过去一直依赖国际合作伙伴——主要是 NASA——将欧洲宇航员送入太空。随着国际空间站计划在 2030 年后退役，届时将由一个或多个美国商业空间站取代。未来 ESA 将需要自行协商为欧洲宇航员争取驻扎商业空间站的机会。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86094" target="_blank"&gt;Windows XP 默认墙纸摄影师去世，享年 84 岁&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                史上观看次数最多的照片、Windows XP 默认桌面背景《Bliss》的摄影师 Charles“Chuck”O’Rear 因癌症于 11 月 17 日去世，享年 84 岁。O’Rear 出生于密苏里州堪萨斯城，从小就对摄影感兴趣，小学时就曾以 5 美分的价格为同学拍肖像。他先后担任《堪萨斯城星报》及《洛杉矶时报》的摄影师，1971 年起在《国家地理》工作。1990 年代他在加州 St. Helena 居住期间结识了一名住在 Marin 的女友，每周五下午都会开车去见她。一个下午他在 Sonoma 县 12 号公路停下车，拍下了那张被无数人看过的照片。他将这张照片取名为《Bucolic Green Hills》，上传到了自己经营的图库公司 Westlight。Westlight 后来被比尔盖茨旗下的 Corbis 收购，之后这张照片就成为了 Windows XP 的默认墙纸，被取名为 《Bliss》。 O’Rear 后来接受采访时说，“这张照片或许会成为全世界辨识度最高的照片。即使我离开人世，人们可能依然记得它。甚至在我去世后的讣告中，它也很可能会被提及。”
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-06</guid><pubDate>Sun, 06 Dec 2026 17:40:41 +0000</pubDate></item></channel></rss>
+            
+            &lt;li&gt;
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86095" target="_blank"&gt;腾讯用开放权重模型解决 65 道数学开放问题&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                腾讯使用其开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布了相关原始思维链轨迹。腾讯称：“大模型已经开始给出颠覆性的数学成果。截至目前，前沿闭源模型已经攻克了两个千禧年大奖难题，包括 Navier–Stokes 方程与黎曼猜想。然而，这些成果都依赖前沿厂商的内部模型，外界无从得知模型的思维过程，以及借助了怎样的智能体集群。公众能够使用的 GPT 与 Claude 前沿模型同样具备解决一些数学难题的能力，但它们的权重并不公开，数学家无法通过思维链（CoT）看出模型是如何思考的，更无从探究其中的机理。我们希望开源模型也能成为数学家的好助手。&lt;br /&gt;
+&lt;br /&gt;
+我们认为，数学开放问题是衡量模型数学研究能力以及智力的理想试金石。因为答案尚不存在，也就不存在评测泄漏。为此，我们从论文中筛选，并结合专家意见，整理出了 140 道被明确提出但尚未解决的开放问题，涵盖几何、分析、代数、数论、组合、图论与理论计算机等方向。这些问题覆盖了从小众开放问题到专门领域中的知名难题各个难度梯级，能有效评估模型解决开放数学问题的能力。
+&lt;br /&gt;
+&lt;br /&gt;
+我们评测了闭源前沿模型 GPT-6.1 Sol 及其上一代 GPT-5.6 Sol，开源模型 Hy4、Kimi K3.1 Pro、DeepSeek V4.1 Flash、以及国产模型 Qwen4-Max 与 GLM-5.4。结果显示，GPT-6.1 Sol 优势明显：单次通过率遥遥领先，每轮成本却只有 1.55 美元，在价格与性能上同时优于所有国产模型；GPT-5.6 Sol、Kimi K3.1 Pro、Hy4、DeepSeek V4.1 Flash 四个模型则大致落在同一条成本—性能曲线上，成本越高，通过率也越高。&lt;br /&gt;
+&lt;br /&gt;
+值得一提的是，Hy4 在几何断层学中一个有 65 年历史的重要问题上取得了重大突破。1961 年，Hammer 问需要多少张 X 射线，才能唯一确定一个凸体。1983 年 Falconer 与 Gardner 各自独立证明，只要两个点源的连线穿过平面凸体，两个定向 X 射线就足以确定它。剩下的情形，即两个点源的连线完全落在平面凸体之外的情形，一直悬而未决。Hy4 在 8 次尝试中的 7 次都诚实地承认没有做出来，但剩下的 1 次完整解决了该问题。
+&lt;br /&gt;
+&lt;br /&gt;
+在此基础上，Hy4 加上我们研发的用于数学证明的多智能体系统 HyProver 彻底解决了该问题一般维数和更广的 阶弦函数版本。除此之外，Hy4 也在移流扩散方程正则性、反应扩散方程动力学与量子哈密顿量复杂性等领域取得了重要进展。&lt;br /&gt;
+&lt;br /&gt;
+我们相信，开放是数学研究的本质要求。因此，我们希望通过这篇博客完整展示前沿模型实验室探索数学开放问题的全过程。为此，我们公开了 Hy4 在 52 道做出来题目上的全部原始思维链轨迹，既包括成功的尝试，也包括失败的尝试；我们也开源了 HyProver，它接入 Hy4 额外解决了 13 道问题。我们希望以更开放、更真诚的方式，与数学界一同探索未知领域。”
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86096" target="_blank"&gt;FreeCAD 26.3 发布，将每年发布 3 个版本&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                FreeCAD 宣布采用新的发布方案，每年发布三个版本，版本号基于日历年，所以今年初发布 FreeCAD 1.1 之后下一个版本是 26.3，再下一个版本将是 27.1。FreeCAD 26.3 的新特性包括：Core——支持同时编辑多个文档，每个文档有独立的任务管理和 undo/redo 记录。重新计算任务在后台运行，采用更细粒度的计算机制，确保大型模型保持流畅响应。表达式编辑器中的自动补全功能现在支持模糊匹配。新增质量属性（Mass Properties） 命令，可计算体积、质量、密度、表面积、重心和惯性，支持根据材料属性进行计算。Part Design——支持参数化去特征（Parametric Defeaturing），支持在孔上创建装饰性螺纹；新增点阵列、路径阵列和圆形阵列...等等。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86098" target="_blank"&gt;LG 新能源因勒索软件攻击停产&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                韩国电池制造商 LG 新能源遭到网络攻击后，于 12 月 6 日起暂停分布于全球各地的生产设施。韩企因网络攻击而在全球范围内全面暂停生产活动，实属罕见。LG 新能源于 12 月 6 日凌晨发现遭到网络攻击，为防止损失进一步扩大，随即关闭网络系统，由此暂停国内外的一切生产活动，复产时间待定。LG 新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国内外生产线连接的网络系统电源，随后向负责应对网络安全事件的韩国互联网振兴院（KISA）报告相关情况。到 12 月 7 日下午，LG 新能源约一半生产基地已恢复生产，在华 3 处工厂尚待复产。该公司称，全球 15 处生产设施中有7处完成网络系统检查并恢复生产，其余设施也将陆续复产。恢复生产的 7 处工厂均在美国，其余 8 处工厂中包括中国南京第一、第二工厂和滨江工厂。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86100" target="_blank"&gt;LibreOffice 过去半年周平均下载量逾百万&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                负责开源办公软件套件 LibreOffice 项目的基金会 The Document Foundation 披露，LibreOffice 26.8 发布之后下载量出现激增，周平均下载量逾百万，认为世界各国都认识到过于依赖少数几家美国公司所带来的问题，正通过拥抱开源软件、开放标准和数字主权去纠正以前犯下的错误。LibreOffice 在 7 月和 8 月月下载量接近 400 万次，9 月突破 450 万次，10 月和 11 月达到 550 万次，逼近 600 万次大关。这意味着在过去六个月里平均每周的下载量逾 100 万次。下载量环比增长为 45.6%，同比增长 61.6%。LibreOffice 项目的捐赠数量也出现了显著增长：9 月捐赠数量超过了 18,000 笔，10 月超过了 20,000 笔；11 月则超过了 22,000 笔。捐赠数量环比增长 35.8%，同比增长 71.4%。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86101" target="_blank"&gt;古腾堡项目下线两周后重新上线&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                古腾堡项目（Project Gutenberg）下线逾两周后重新上线。此前有黑客利用该项目已故 CEO 的凭据，在多个热门书籍页面中植入了色情网站链接。古腾堡项目成立于 1971 年，是历史最悠久的数字图书馆，提供数以万计的免费和版权过期电子书，用户无需注册或付费即可访问。古腾堡项目文学档案基金会执行董事 Eric Hellman 表示，安全事件发生于 11 月 15 日，几小时后便被工作人员发现。他们没有发现数据被盗、删除或加密的情况。目前尚不清楚入侵者是如何获取凭据的。对于幕后黑手，Hellman 认为是 Claude kiddies——即利用 AI 工具搞破坏的人。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86102" target="_blank"&gt;Wireshark 5.0 发布&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                开源网络抓包分析工具 Wireshark 释出了 v5.0 版本。主要新特性包括：记录发送或接收每个数据包的本地进程；HTTP/3 解析器支持重组和解压；统计捕获数据中字段值的出现频率；支持更改颜色、字体和外观模式；等等。Wireshark 上一个版本是 4.6.10，版本号跃迁不是因为包含大量新特性，而是 Wireshark 主开发 Gerald Combs 希望和配套的系统调用和日志分析工具 Stratoshark 对应起来，Stratoshark 刚刚发布了 1.0 版本，它和 Wireshark 共享代码库。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86103" target="_blank"&gt;AI 订阅服务的留存率较低&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                哈佛商学院教授 Mark Egan 领导的团队发表论文《Competition in Generative AI: Evidence from Consumer Demand（尚未经过同行评审）》，分析了 1.74 亿消费者和 1140 亿笔交易的信用卡及借记卡数据。数据显示，截至 2026 年 4 月，约 2.9% 的美国消费者曾为至少一项主流生成式 AI 服务付费。四家主要 AI 服务提供商 OpenAI、Anthropic、Google 和 xAI 的年用户留存率在 20% 到 45% 之间。研究人员发现，同时付费订阅多项 AI 服务的情况确实很常见，但随着主流模型能力不断增强，多重订阅的现象略有减少，且在重大模型发布节点，用户切换服务的行为会出现激增。他们发现，消费者越来越倾向于将 ChatGPT、Claude 和 Gemini 等服务视为高度可替代的产品，对单一服务提供商的忠诚度远不及对 AI 技术本身的忠诚度。消费者的需求对价格高度敏感，价格每上涨 10% 需求会下降 46%，几乎所有付费用户都倾向于选择每月 30 美元或以下的入门级套餐。主要服务于企业客户的 Anthropic 每投入 1 美元的算力成本，能产生 1.77 美元的收入。相比下以个人消费者为主的 OpenAI，每投入 1 美元算力成本，仅能产生约 0.70 美元的收入。企业客户的粘性通常高于个人用户。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;11. &lt;a href="https://www.solidot.org/story?sid=86104" target="_blank"&gt;巨细胞病毒感染后会终生留在大脑&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失。研究显示，大脑免疫细胞在抑制病毒过程中可能会付出某种代价。这或许解释了为什么感染巨细胞病毒与痴呆症等神经退行性疾病的风险增加相关。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;12. &lt;a href="https://www.solidot.org/story?sid=86105" target="_blank"&gt;日本考虑上调高度专门职在留资格的年收入要求&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨论把学术类和技术类的 1 号上调至 400 万日元、2号上调至 700 万日元，把经营类的 1 号上调至 900 万日元、2 号上调至 1500 万日元。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-07</guid><pubDate>Mon, 07 Dec 2026 22:32:26 +0000</pubDate></item></channel></rss>
