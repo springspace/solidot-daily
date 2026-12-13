@@ -1,62 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Sat, 12 Dec 2026 02:11:54 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月12日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Sun, 13 Dec 2026 00:55:45 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月13日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86139" target="_blank"&gt;亚马逊原住民 750 年前就会制作面包&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                根据发表在《科学》期刊上的一项亚马逊雨林考古研究，至少在 750 年前原住民社区就已经在用木薯、本地块茎植物和玉米制作并保存面包。面包是人类最古老的食物加工技术之一。来自近东和地中海地区的考古证据表明，面包制作的历史至少可追溯至 1 万 4400 年前；而面包可能独立起源于世界不同地区。然而热带地区（尤其在亚马逊一带）面包制作的起源仍知之甚少，因为植物性食物和许多其他易腐材料一样，很少能在考古记录中得以保存。研究人员分析了 44 个得到保存的原住民面包（pães-de-índio）。放射性碳测年显示，部分样本已有 700 多年历史；淀粉分析则鉴定出多种成分，包括木薯、野生马铃薯、玉米、辣椒和棕榈果实。显微证据表明，这些成分经过了多种加工处理，包括研磨、加热和发酵；这些面包至少采用了两种不同的制作方法。这两种面包的外壳均已硬化，很可能是慢烤或烟熏所致；这或许有助于保存面团。带硬壳的面包很可能也被埋藏以确保得到长期保存。原住民面包制作技术从 13 世纪一直延续到至少殖民时期，并可能延续至 20 世纪。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86149" target="_blank"&gt;科学家揭示灯塔水母返老还童的秘密&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                灯塔水母（Turritopsis dohrnii）当遭遇环境压力或自身衰老时，成年的水母体会停止正常生命进程，身体萎缩并变成一个包囊，最终重新生长出幼年的水螅体群体，完成一次返老还童的逆向发育，理论上可以不老不死。研究团队从意大利海域采集了灯塔水母群体，在实验室里成功连续培育了 8 年，借助多组学测序和显微成像技术，研究人员追踪了灯塔水母逆转的每一个阶段。在外观上，成年水母体会依次经历“四叶期”和“气泡期”，随后缩成一团，表面分泌出一层起保护作用的几丁质外壳，并在附着基底后长出匍匐茎和全新的幼年水螅体。整个过程通常只需约一周时间。而在微观层面，水母的细胞总数骤减了约 8 倍，原本高度特化的肌肉细胞、神经细胞和黏液细胞通过细胞凋亡与自噬被大量清除，细胞增殖也一度暂停，直到包囊后期准备长出新水螅体时才重新恢复分裂。研究人员发现，经历如此剧烈的“重生”，灯塔水母的遗传信息却几乎没有受损。逆向发育后的新生水螅体既没有积累新的基因突变，染色体末端的端粒（常被视为细胞衰老的时钟）也没有缩短。这说明，灯塔水母的这种能力并不来源于变异，而是精准地重启了原本就写好在基因组里的程序，且理论上可以无限重复。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86140" target="_blank"&gt;《影之刃零》赢得 TGA 最佳动作游戏&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                《影之刃零》获 TGA 最佳动作游戏奖，成为继 2024 年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。《影之刃零》由灵游坊（S-Game）开发，于 10 月 29 日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，发售 72 小时内，全球销量突破 400 万份。GTA 6 赢得了 TGA 年度游戏奖、最佳游戏指导、玩家之声、最佳叙事、最佳音乐、最佳音效设计、最佳表演、最佳动作冒险等主要奖项， 最佳艺术指导授予了《塞尔达传说：时之笛》重制版。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86150" target="_blank"&gt;在音乐节上蚊子对缺少责任感的人更感兴趣&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据发表在《PLOS Neglected Tropical Diseases》期刊上的一项研究，参加音乐节等大型活动的人为减少被蚊子叮咬，可能需要少喝啤酒或者少与人同床共枕，虽然这么做可能会减少生活的乐趣。研究人员邀请荷兰 Lowlands 音乐节的成年参与者填写匿名问卷，内容包括从个人卫生到物质使用等。然后研究人员要求每位参与者向一个装有蚊子和糖喂食器的有机玻璃盒吹气。通过这种方式激活蚊子后，参与者将右臂贴在笼子侧面，笼壁上的小孔能让参与者身上的气味分子飘进去，同时能防止蚊子叮咬。盒子下方架设的摄像头记录下了每只蚊子试图落在参与者手臂上的次数。有 524 名参与者参与研究，在剔除了使用驱蚊剂以及数据不足的参与者之后，共有 465 人被纳入分析。结果显示，蚊子对前一天晚上与人同床共寝的参与者，以及饮用过啤酒的人表现出更强的兴趣。血液酒精浓度并未显示出对蚊子吸引力有明显影响，结果仅与啤酒相关。性别、年龄和血型对蚊子对个人的吸引力之间未表现出明显的关联。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86141" target="_blank"&gt;时代杂志年度人物是 Dario Amodei&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                《时代》杂志的年度人物是 Anthropic 联合创始人兼 CEO Dario Amodei。现年 43 岁的 Amodei 毕业于斯坦福大学。在从 OpenAI 离职后他在 2021 年与妹妹共同创办了 Anthropic。仅仅相隔不到六年时间，Anthropic 于 2026 年 11 月 19 日上市，筹资 810 亿美元，估值 1.5 万亿美元，创下了 IPO 发行规模的历史纪录。据彭博社估计，这位出生于加州、拥有普林斯顿大学生物物理学博士学位的 CEO 目前身家约 287 亿美元。《时代》与 Anthropic 存在利益关系：其所有者 Marc Benioff 是 Salesforce CEO，而 Salesforce 持有 Anthropic 的股份。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86151" target="_blank"&gt;捷克政府因网络攻击关闭 IT 系统&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务。所有涉及人口登记、身份证件、旅行文件及驾执的相关办理流程都暂时停止。捷克政府未确认攻击的类型或攻击者的身份，只是表示异常高的操作流量，入侵尝试的模式类似于 AI 工具的活动。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86142" target="_blank"&gt;泰国反对党领导人成为间谍软件的目标&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                加拿大多伦多大学公民实验室报告，泰国反对党人民党领导人 Natthaphong Ruengpanyawut 的 iPhone 手机在 2026 年遭到多次入侵。公民实验室的分析认为，手机遭到了 Paragon 公司间谍软件的入侵。从 2026 年 2 月至 6 月这部 iPhone 至少遭到过五次入侵。Natthaphong 以及民主党领导人和前总理 ​Abhisit Vejjajiva 在 11 月表示他们收到了苹果的安全警告，称他们的手机成为间谍软件的攻击目标。公民实验室是应 Natthaphong 本人的请求对手机进行了分析，经其同意发布了调查结果。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86152" target="_blank"&gt;OpenWrt 项目缩短稳定版本的支持时间&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                OpenWrt 项目以人手资源有限宣布缩短稳定版本的支持时间。如果有企业依赖于 OpenWrt 的旧版本，不妨投入资金资助 LTS 版本。以前 OpenWrt 项目稳定版本释出之后会提供一年支持，在新稳定版本发布之后还会继续支持旧版本 6 个月时间。新的政策取消了继续支持 6 个月。OpenWrt 项目将只支持当前的稳定版本和正在开发的版本。OpenWrt 17.01、18.06、19.07、21.02、22.03 和 23.05 已停止支持，OpenWrt 24.10 于 2026 年 9 月停止支持，OpenWrt 25.12 是目前唯一支持的稳定版本，将一直支持到 2027 年 2 月新稳定版本的发布。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86143" target="_blank"&gt;旅行者 1 号恢复发送工程数据&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                12 月 8 日 NASA 旅行者 1 号探测器恢复向地球传回工程数据。该探测器于 11 月 14 日意外停止传输数据，但仍持续发射无法解读的载波信号。这次恢复传回的工程数据/遥测数据能反映探测器当前的运行状态和健康状况。在任务团队对飞行数据子系统（Flight Data Subsystem，FDS）进行重置后，遥测数据重新开始传回地球。FDS 是一台机载计算机，负责对探测器的工程数据和科学数据进行打包处理，然后再将其发送回地球。任务团队还重新正确设置了 FDS 的状态向量（state vectors）。状态向量是一组用于配置系统运行状态的参数。此前这些参数出现错误配置，导致系统发生故障，进而中断了数据传输。目前任务团队仍在调查状态向量发生错误配置的原因。在旅行者 1 号历史上，曾有两次类似情况，分别发生于 1981 年和 2023 年：探测器停止传回数据，但仍继续发射载波信号。两次故障的原因各不相同。为解决此次问题，任务团队查阅了此前两次故障的技术文档。1981 年留下的任务记录提供了关键线索，其中记载了状态向量配置错误曾如何导致通信中断。在确认运行状态正常之前，团队将继续让探测器保持在一种暂不回传科学数据的工作模式下。旅行者 1 号目前距离地球一光日，即发送数据需要两天才能收到回应。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86153" target="_blank"&gt;德州拟建数据中心项目大部分未找到客户&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难被迫暂停一处为 Anthropic 公司提供算力的数据中心项目。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86144" target="_blank"&gt;一高危 Windows 漏洞正被大规模利用&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                微软本周二释出的例行安全更新修复了一个高危漏洞 CVE-2026-142748 aka NemesIIS。该漏洞影响基于 .NET Framework 的 Web 框架 Microsoft IIS ASP.NET——被用于构建自定义应用。作为 .NET Framework 的一部分，ASP.NET 包含在几乎所有版本的 Windows 中。攻击者可利用漏洞将恶意 Visual Basic 代码注入到 ASP.NET 生成的源代码中。该漏洞的风险评分为 9.8/10 分，安全公司 Searchlight Security 利用 OpenAI 的 Daybreak 模型发现了该漏洞。在微软释出补丁数小时内，数十个黑客组织就开始利用该漏洞发动攻击。分析师称，每一个未打补丁的 ASP.NET Web 服务器都可能被利用。已有数千个存在漏洞的机构被入侵。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86145" target="_blank"&gt;2027 年极有可能是有记录以来最热的一年&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                英国气象局警告 2027 年极有可能是有记录以来最热的一年。2027 年全球平均气温预计将比 1850-1900 年平均水平高 1.58°C-1.82°C，中值为高 1.70°C。如果这一预计正确，这将是全球气温连续第五年比 1850 年以来的 50 年平均水平高至少 1.4°C。自工业革命以来，地球全球平均气温上升的主要原因是大气温室气体浓度不断增加。今年发生的厄尔尼诺现象也是导致目前全球平均气温偏高的因素之一，与温室气体的长期影响相比，厄尔尼诺现象的影响是暂时的，且幅度较小。英国气象局气温预测团队负责人 Adam Scaife 教授称，厄尔尼诺现象每增强 1 度，次年全球平均气温会升高约 0.1 度。这意味着即使剔除厄尔尼诺现象的影响，2027 年仍将是有记录以来最热的年份之一——这是因为大气中温室气体浓度的增加正在持续推高全球气温。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86146" target="_blank"&gt;NASA 火星轨道器燃料耗尽，结束 25 年的任务&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                NASA 火星轨道器 Mars Odyssey 燃料耗尽，结束了逾 25 年的轨道探测任务，它创下环绕地球以外天体运行时间最长的飞行器纪录。Mars Odyssey 的名字致敬了库布里克（Stanley Kubrick）的电影《2001: A Space Odyssey》，于 2001 年 4 月 7 日搭乘波音的 Delta II 火箭从佛罗里达州卡纳维拉尔角发射升空，当年 10 月 24 日抵达火星，最终进入了一条距离火星表面 450 公里的极地轨道。在逾 25 年服役期间，它发现了火星极地附近大量的冰沉积物，为火星地表的漫游车提供了与地球通信的中继通信链路。Mars Odyssey 配有 4 个反作用轮，其中一个在 2013 年就失效，今年 11 月第二个反作用轮发生故障停止工作，它的姿态控制需要三个反作用轮，否则就需要动用消耗燃料的姿态控制推进器。这次故障加速了燃料的消耗。任务团队最终决定结束其任务。目前火星轨道上还有 NASA 的 Mars Reconnaissance Orbiter 以及 ESA 的 ExoMars Trace Gas Orbiter 充当通信中继网络。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86147" target="_blank"&gt;寒冷的天气有助于缓解忧郁症&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响。前者认为寒冷暴露作为一种情绪调节的辅助手段具有一定潜力，而后者通过小鼠研究发现鼠脑中存在一个能对寒冷做出反应的神经回路，激活该回路有助于减轻抑郁等症状。第二项研究中，研究人员还对 40 名抑郁症患者展开初步的临床试验：实验组两周内每天对头部进行两小时寒冷​​刺激。结果显示，实验组相对于对照组，抑郁症状减轻更为明显。研究人员强调需要更大规模的研究去判断效果。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86148" target="_blank"&gt;Dario Amodei 想要杀死开放权重模型&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Gottheimer 以及密歇根州共和党众议员 John Moolenaar——都接受过 Anthropic 公司的巨额资助。名叫 Public First Action 的组织也是 Gottheimer 的支持者，而 Anthropic 向该组织捐赠了至少 4000 万美元。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-12</guid><pubDate>Sat, 12 Dec 2026 02:11:54 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-13</guid><pubDate>Sun, 13 Dec 2026 00:55:45 +0000</pubDate></item></channel></rss>
