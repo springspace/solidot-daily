@@ -1,20 +1,56 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Mon, 14 Dec 2026 00:35:17 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月14日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Tue, 15 Dec 2026 06:12:16 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月15日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86154" target="_blank"&gt;OpenAI 发布扩展黎曼猜想证明&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                OpenAI 发布了一系列新的数学论文手稿，其中包括 ABC 猜想和扩展黎曼猜想的证明。扩展黎曼猜想的证明代码已通过 Lean 的验证。OpenAI 竞争对手 Anthropic 的数学家 Levent Alpöge 在三周前公布了黎曼猜想的证明，但其结果晦涩难懂，相比下 OpenAI 的结果则简单易懂多了。OpenAI 的扩展黎曼猜想证明是基于张量理论（tensor theory），与 Anthropic 的方法存在显著差异。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86157" target="_blank"&gt;微软 Azure 云储存服务宕机 11 小时&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                微软云服务再次发生大规模宕机事故。微软称，多个区域的 Azure Storage 云储存基础设施发生问题，导致部分部分存储资源不可用，用户访问这些资源时会报错。故障始于 12 月 13 日 17:30 UTC 左右。受影响的服务包括：Azure Backup、Azure Container Registry、Azure Cosmos DB、Azure Data Explorer、Azure SQL Database、EventHubs、KeyVault、Logic Apps、Service Bus、Virtual Machines、Virtual Machine Scale Sets  以及 Web Apps。除中国外，所有 Azure 区域都受到宕机影响。问题的根源可能是最近的一处软件或配置变更引入了 Bug。到 12 月 14 日 04:30 UTC 微软宣布问题已经修复服务恢复正常。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86155" target="_blank"&gt;家里的生态系统&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                人们通常不会把自己的家看作生态系统。但一项迄今为止规模最大的室内生物多样性调查已识别出栖息于加拿大和美国住宅、办公室及其他室内空间的近 2100 种生物。该项目约有 3000 名志愿者参与，分别记录下在自家客厅、地下室和厨房中发现的野生昆虫及其他生物。在排名前十的物种中，有 5 种昆虫、4 种蜘蛛和 1 种蜈蚣。亚洲瓢虫（Harmonia axyridis）位居榜首，这是一种带斑点的小型昆虫，常在冬季寻找室内避寒。数据来自名为“永不独居”（Never Home Alone）的社区科学项目，项目邀请志愿者提交室内野生动植物观测记录至 iNaturalist 平台。iNaturalist 是一个在线平台兼移动应用，用户可记录并标注所遇到的野生动物、植物及其他生物。研究将“室内野生生物”定义为并非由人类刻意带入室内的所有生物，因此不包括宠物和盆栽植物。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86158" target="_blank"&gt;Meta 旗下服务发生大规模宕机&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据 Downdetector.com 的报告，Meta 旗下服务 Instagram、Facebook、WhatsApp 以及 AI 智能体 Muse 在美国发生大规模宕机事故。截至 12 月 14 日 12:32 a.m. ET (0532 GMT) 逾25,800 名用户报告 Instagram 出现访问问题，而 12 月 13 日的 11:36 p.m. ET 报告故障的用户数超过 32,900。Meta 同时发生故障的还包括商业服务如 WhatsApp Business Platform 和 Facebook Ads Manager。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86156" target="_blank"&gt;当遇到无法解决的问题时狗比猫更早寻求人类的帮助&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                家犬和家猫是人类最亲密的动物伴侣，但它们的演化历史和社会组织结构都存在显著差异。犬是从一个高度社会化的祖先驯化而来，而猫的祖先则是独居物种，它们与人类的互动关系存在显著差异。研究人员训练了 68 只犬和 65 只猫，学会从一个装置中获取食物，随后又将装置设为无法获取食物的状态，观察它们如何做出反应。结果显示，犬和猫首先都会自己试图解决问题，但当无法解决时，它们会转向人类求助。家犬和家猫在尝试解决问题时所花费的时间都差不多，当无法解决时狗转向主人的时间点更早，持续时间也更长。犬采取了一种主动的社会策略。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86159" target="_blank"&gt;调查显示 92% 的 Web 开发者使用 AI&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示会让一个智能体发布所有内容。66% 的受访者表示为了在 ChatGPT、Perplexity 和 Google AI Overviews 等 AI 工具的回答中表现更好而改变了内容。受访者更青睐 Statamic、Craft CMS 和 October CMS 等小型 CMS，WordPress 正在大量流失用户，离开它的受访者人数远多于选择使用它的人数。还有很多受访者不使用 CMS 而是建立静态网站或使用 AI 构建的网站。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-14</guid><pubDate>Mon, 14 Dec 2026 00:35:17 +0000</pubDate></item></channel></rss>
+            
+            &lt;li&gt;
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86160" target="_blank"&gt;法国计划新建 14 座核反应堆&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。新建核反应堆总数达到 14 座。Macron 称法国的核能复兴计划对增强法国的工业竞争力、创造就业机会以及实现气候目标至关重要。他认为在 AI 竞争中法国充足的电力供应是一大优势。法国目前正在运行的核反应堆共 57 座，首批六座新反应堆计划于 2038 年至 2043 年间投入使用。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86161" target="_blank"&gt;比特币的知名投资者纷纷退出&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                在经历 14 个月的熊市之后，比特币的知名投资者选择了退出。他们决定退出的理由并不相同。《富爸爸穷爸爸(Rich Dad Poor Dad)》作者 Robert Kiyosaki 是在目睹 AI 技术足够先进到能破解加密技术后决定退出。虽然 NSA 强调 AI 目前还不会构成直接威胁，尽管如此数天内有很多多年来一直没有移动的比特币进行了转移，其中包括 2009 年的比特币。库班（Mark Cuban）接受采访时表示，他是在 2020 年左右首次买入比特币，将其视为一种容易转移的数字黄金。很多投资者都认为在地缘政治或金融动荡时期人们更可能转向比特币。库班指出，当动荡真的发生时，比特币的表现和其它高风险投资基本一致，它仍然更多受到供需的驱动，库班认为这偏离了其初衷。Anthony Adams 是在 2016 年首次参与比特币投资，当时比特币的价格只有 400 美元，他已经卖掉了自己持有的加密货币资产，一个月前彻底退出，他认为区块链技术彻底失败了。他说，比特币让人一夜暴富的时代已经过去了，现在有比比特币更好的投资选择。他如今经营着一家 AI 公司。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86162" target="_blank"&gt;印度要求消息应用新账户绑定手机卡&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                印度宣布从 2027 年 1 月 1 日起 WhatsApp 等消息应用在新用户注册时必须绑定手机 SIM 卡。印度政府原计划现有用户也需要强制绑定手机卡，但在遭到强烈反对之后暂时放弃了这一要求。印度政府的理由是此举有助于遏制网络诈骗。印度是 WhatsApp 最大的市场，有逾五亿用户。印度政府仍然要求 WhatsApp 引导现有用户绑定手机卡，如果在多次提醒后未完成绑定将被强制登出账户，但这一要求没有设定最后期限。新规加剧了 Meta 在印度所面临的困境。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86163" target="_blank"&gt;新织物材料能在热浪下使皮肤降温最高 12 C&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                沙特阿卜杜拉国王科技大学的研究人员研发出一种新织物材料 Anti-B。通过氢键作用将生物质来源的壳聚糖与聚甲醛相结合，这种新纺织材料不仅能在极端高温环境下帮助降低皮肤温度，还能缓解汗液带来的不适，并抑制细菌滋生。领导该项研究的材料科学与应用物理学教授 Qiaoqiang Gan 表示：“随着热浪发生的频率和强度不断增加，如何保护人们免受极端高温的影响变得日益重要。人们通常将关注重点放在建筑物的降温上，但穿着同样至关重要。我们的研究旨在开发一种新型织物，使其在炎热环境下帮助保持皮肤凉爽，同时抑制汗液引发的细菌滋生。”传统凉感织物主要通过反射太阳光并促进人体热量向外散发来实现被动降温，无需消耗电能即可降低皮肤温度。然而汗液可能削弱的降温效果，因为汗液会降低织物对太阳光的反射能力。壳聚糖是一种来源于海洋生物加工废弃物（如虾、蟹外骨骼）的天然抗菌材料；聚甲醛则是一种成本较低、具有疏水性的塑料。研究人员采用一种名为卷对卷静电纺丝（roll-to-roll electrospinning）的可规模化制造工艺，成功制备出米级尺寸的 Anti-B 织物片材，在校园内开展了户外性能测试。在高温高湿环境下，研究人员利用能模拟人体皮肤温度的加热装置，将该材料与棉织物及传统防护织物进行了对比测试。结果表明，与棉织物相比，Anti-B 可使模拟皮肤表面温度最高降低 12.3 ℃；与传统防护织物相比，降温幅度最高可达 6.2 ℃。即使在多云天气及模拟出汗条件下，该材料依然能保持良好的降温性能。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86164" target="_blank"&gt;科学家培育大肠杆菌 6 万代&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                一个持续生长了 6 万代的细菌群落进化出了更快的分裂速度，并获得了一些出人意料的适应快节奏生长的特性。研究人员想让细菌生长超过 100 万代，以探明生命最基本功能之一 ——生长和复制背后的生物学因素。这项实验是受长期进化实验（LTEE）启发。LTEE 由密歇根州立大学的进化生物学家 Richard Lenski 团队开展，自 1988 年以来一直在培养 12 个大肠杆菌种群，是有史以来运行时间最长的进化实验之一。这项新实验选择利用机器，通过连续数万代恒定供应生长培养基让大肠杆菌永久保持指数生长状态。实验连续运行了两年，其间细菌分裂了约 6 万次。而 LTEE 用了 25 年才达到这一数字。经过 6 万代后，他们的大肠杆菌能每 16.7 分钟翻一番，而实验开始时细菌每 19 分钟才增长一倍。此外它们细胞也长得更大。但矛盾的是，它们复制基因组的速度变慢了。5 个独立生长的种群出现了相似的突变，表明进化可以在相同条件下反复得出相似的遗传解决方案。最常发生突变的基因名为 fhuA，它提供了对一种可感染大肠杆菌的噬菌体 Φ80 的抗性。该噬菌体以非复制形式存在于创始细胞的基因组中，随后通过随机突变被重新激活。这在 5 个种群中的发生时间不同，但每次抗性突变都占据主导地位。&amp;nbsp;
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86165" target="_blank"&gt;一亿年前北美出现过一种猫咪大小的鳄鱼&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                一亿年前北美大陆曾出现过一种家猫大小的鳄鱼。这种鳄鱼主要栖息在陆地，以小动物为食，与今天生活在沼泽或湿地的现代鳄鱼截然不同。这种家猫大小的鳄鱼属于已灭绝的戈壁鳄科（Gobiosuchidae），体长略超 1 米，是一种长腿、活跃且类似猫的捕食者。此前仅在中国、蒙古和西班牙发现过类似的标本。研究人员在爱达荷州东南部的 Bonneville 县和 Caribou 县的粉砂岩和砾岩地层中发现了两个标本，其中一种为类家猫鳄鱼，另外一种鳄鱼标本则属于 Paluxysuchidae 科，体长 7 米左右，略大于现存最大的鳄鱼。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-15</guid><pubDate>Tue, 15 Dec 2026 06:12:16 +0000</pubDate></item></channel></rss>
