@@ -1,68 +1,68 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 16 Dec 2026 04:08:50 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月16日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 16 Dec 2026 19:18:24 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月16日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86166" target="_blank"&gt;维基媒体的硬件成本自 2025 年 12 月以来增至三倍&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                维基媒体基金会表示自 2025 年 12 月以来硬件成本增至三倍，年度支出从 400-500 万美元增至 1300 万美元。原因众所周知，AI 热下大量建造数据中心，导致全球内存芯片、处理器和数据存储组件短缺。维基媒体基金会管理着大约 2500 台自己的服务器，除了硬件成本，它还面临机器人和数据抓取程序流量激增带来的基础设施压力。基金会警告不断上涨的成本可能会对其未来几年的预算产生深远影响。基金会称其总预算的半数用于支持维基百科运行所需的技术及相关技术人员。维基媒体基金会还计划扩展业务并引入新项目，包括在其基础设施上为受信任的社区开发者提供 LLM 支持，如用于核实维基百科条目中引用的来源是否准确，这意味着需要部署更多服务器，增加包括 GPU 在内的硬件资源。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86178" target="_blank"&gt;Windows 将只支持 UEFI 固件不再支持旧的 BIOS&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                微软官方博客宣布，从 2027 年 1 月起 Windows Insider Preview 版本将只支持 UEFI 固件不再支持旧的 BIOS 固件。使用 BIOS 固件——其中包括第一代 Hyper-V 虚拟机——设备将不会收到新版本的推送，而新版本也将无法在这些设备上启动。微软此前已声明将停止支持 BIOS，Windows Server 2028 也将不支持 BIOS。从 BIOS 到 UEFI 的过渡已经持续了二十多年，微软现在认为完全停止支持 BIOS 的时机已经成熟。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86168" target="_blank"&gt;微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                微软内部团队用 Rust 语言重写了 Xbox app，将启动时间减少到 1.7 秒。Xbox 业务 CEO Asha Sharma 称，重写后的应用启动时间不到两秒，且内存占用降低了 70%。相比下，目前的 Xbox app 启动需要 10.7 秒，而即将推出的新版本启动时间为 4.6 秒，但暂时不清楚用 Rust 开发的版本何时会推出。Discord 公司最近也在用 Rust 语言重构其桌面和移动客户端，与微软的结果类似，早期测试显示大幅降低了内存占用和减少了启动时间。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86179" target="_blank"&gt;趋势科技成为正在进行的 IIS 漏洞攻击的受害者&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                安全公司也成为了正在进行的 IIS 漏洞攻击的受害者。在微软上周释出补丁修复名为 NemesIIS 的 Microsoft IIS 高危漏洞之后，黑客组织就开始利用自动化工具攻击未及时打上补丁的 IIS 服务器。而安全公司趋势科技的 IIS 服务器在这一波攻击中遭到入侵，导致用户信息泄露。趋势科技日本公司周二发表声明，一台面向日本市场的资源服务器遭到入侵，逾 5 万项资产可能受到影响。泄露的数据涉及公司的合作伙伴门户，具体包括姓名、公司名称、电子邮件地址、用户名以及合作伙伴门户的登录密码。合作伙伴门户旨在为业务合作伙伴提供销售工具、培训资源、许可信息以及潜在客户开发活动等。趋势科技表示已重置所有受影响的密码，尚未发现任何利用泄露信息进行未经授权登录行为。趋势科技建议客户修改重复使用的密码。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86169" target="_blank"&gt;AI 如何影响哈佛的 Math 55 课&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称，它包括了 Studies in Algebra and Group Theory (Math 55a)和 Studies in Real and Complex Analysis(Math 55b)。比尔盖茨大一曾选修过 Math 55，最后拿到了 B+ 的成绩，他可能意识到自己的数学天赋并不那么出众，大二他创办了微软。另一位选修过 Math 55 的是最近因为 AI 证明黎曼猜想而引发广泛关注的数学家 Levent Alpöge。今年选修 Math 55 的学生正处于一个特殊时刻，整个数学领域正经历一场重塑。当这批哈佛新生还在读初中时，AI 在基础算术方面的表现甚至不如小学生；当他们读高中时，AI 已能在国际数学奥林匹克竞赛中获得金牌；当他们搬进大学宿舍时，AI 已能解决一系列长期困扰人类的数学难题了。自微积分诞生以来，数学还从未发生过如此巨大的变革。随着 AI 前沿实验室在数学上投入数亿美元，数学成为衡量 AI 技术进步最直观的标尺。选修过 Math 55 的哈佛数学教授 Lauren Williams 认为，仅仅因为 AI 解决了一系列数学猜想就断言数学已死实在太荒诞，还有无数猜想等待人们提出。二十年前 Math 55 只有 11 名学生。而今年的注册人数达到了 70 人，创历史新高。班级性别构成也发生了变化：从最初全部都是男性，转变为约三分之一的学生为女性。今年选修的学生有大约 100 人，但很多学生第二周就退出了。Math 55 禁止学生使用 AI 完成作业，但可以将 AI 作为理解上课内容的辅助工具。教授不再布置课后的测试，改为口试或线下笔试。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86180" target="_blank"&gt;好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                美国演员、武术家和特技演员艾伯特·梁(Al Leong)于 12 月 10 日因中风并发症去世，享年 74 岁。梁以武术身手、蓄长卷发及醒目的傅满洲式胡须为人熟知。尽管很少在荧幕上开口，但作为 80、90 年代好莱坞动作大片中的常客，他逐渐成为影迷喜爱的邪典人物。他所饰演的角色多为被好莱坞巨星击败的反派手下或恐怖分子。他曾与梅尔吉布森、布鲁斯威利斯、施瓦辛格、道恩强森、基努里维斯等好莱坞明星合作过。根据 IMDb 的记录，他出演的作品超过 75 部。由于不断饰演下场凄惨的反派角色，他获得了一个绰号——“好莱坞被杀次数最多的人”。最值得一提的是，他在 1988 年的《虎胆龙威》中即兴发挥，在准备打斗时他突然停下来从柜台后拿了一块糖果。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86170" target="_blank"&gt;针对微软 IIS 漏洞的攻击在扩大&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。安全公司 ESET 周一报告称发现了一种蠕虫病毒，其设计目的旨在对互联网进行详尽扫描，搜寻存在 NemesIIS 漏洞的服务器，在发现后对其发动攻击。受攻击影响的美国政府机构包括 NASA、能源部、专利局、国家公园管理局，以及橡树岭国家实验室和内华达国家安全基地等政府相关实体。任何安装了 IIS 的 Windows 服务器管理员都应确保服务器已安装所有补丁，检查日志以确认服务器是否已被入侵。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86181" target="_blank"&gt;研究证实有健康的胖子&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                长期以来，判断一个人是否肥胖，最常用的是身体质量指数（BMI），即体重除以身高的平方。这个指标方便直观，但无法区分多出来的是脂肪还是肌肉，也不能说明脂肪是否已损害身体健康。《柳叶刀-糖尿病与内分泌学》临床肥胖诊断标准委员会在 2025 年发表一项报告，提出一个新的肥胖诊断框架：先通过 BMI、腰围、腰高比等指标确认体脂是否过多，再评估脂肪是否造成器官功能损害，以此重新定义“临床肥胖”。研究人员通过对全球超过 84 万个样本的量化分析，验证了上述新框架的科学性和适用性。在新框架下，科学家分析发现，肥胖人群中约有 1/4-1/3 属于临床肥胖——体脂过多已经造成可测量的器官功能损害。而其余多数人虽然体脂过多，但还没有达到临床肥胖的诊断条件，即处于临床前肥胖阶段。研究进一步显示，临床肥胖者的死亡风险比不肥胖和没有器官功能损害者高出 69%；而临床前肥胖人群的死亡风险仅上升 19%，远低于临床肥胖组。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86171" target="_blank"&gt;猴子使用类似算法的方法解决背包问题&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                打包行李或平衡预算之类的任务旨在规定限制内选出最优的组合。这种任务被称为背包问题，属于 NP 完全问题，也就是随着选项的增加，组合数会呈指数级增长。一项对猴子神经元活动的研究发现，猴子会使用类似算法的方法解决背包问题。人类依赖算术去解决背包问题，但猴子显然不会算术。对猴子的背包问题实验发现，大部分情况，猴子采用的是所谓的“贪心算法（greedy algorithm）”，也就是先选价值最高的，接着选下一个，依此类推。但在 30% 的试验中，猴子的选择符合更复杂的算法逻辑，构建并比较多种组合，因此做出决定的时间也更长。研究人员通过植入电极记录了猴子背外侧前额叶皮层 202 个神经元活动数据，该大脑区域在工作记忆和高级认知功能中发挥重要作用。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86182" target="_blank"&gt;香港日语测试 40 人疑因集体作弊被取消考试资格&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                负责在香港举行日本语能力测试（JLPT）的香港日本语教育研究会 15 日发布消息称，已取消在本月 6 日考试中违规使用接收设备（耳机）或使用嫌疑较大的 40 名考生的应试资格。JLPT是外国人取得日本的在留资格和在日就业的必要条件。6 日的考试中发生疑似利用微型耳机从外部接收答案信息的集体作弊情况。小红书上曾发现有商家兜售 JLPT 作弊服务，包括微型耳机在内，整套售价为 3 万元人民币。该研究会还取消了另外 6 名考生的应试资格——4 人在考试期间使用手机，另外 2 人不遵从监考人员指示。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86172" target="_blank"&gt;减少娱乐性质的屏幕使用有助于改善心理健康&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                数字设备已成为日常生活中的一部分，但过度使用屏幕可能会对心理健康产生负面影响。沙特 Sattam bin Abdulaziz 王子大学的研究人员对本校的本科生展开了一项减少娱乐屏幕使用的实验。80 名学生被随机分配到实验组和对照组。实验组的学生在两周内将非学习类的屏幕使用时间减少 50%，对照组不变。结果显示，实验组参与者的感知压力和负面情绪相比对照组显著降低。研究结果表明，有目的地暂时减少非学习类屏幕使用时间，有助于提升心理健康水平。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86183" target="_blank"&gt;为追赶 AI 竞争对手 Meta 大规模拆书扫描&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，这种收集数据集的做法属于“合理使用”。使用影子图书馆的盗版电子书库则被认为存在法律风险，因此 Meta 公司正从盗版书数据转向购买实体书收集训练数据。为加快扫描实体书 Meta 启动了 Project Vellum 项目。它原计划在 10 月前完成 100 万册书籍的扫描，并力争在 10 月底前扫描 300 万册图书。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86173" target="_blank"&gt;山东研究发现数学性别刻板印象与数学学习焦虑正相关&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                对山东临沂一所公立中学一群平均年龄 13.5 岁、女生占 55% 的 469 名初一和初二学生的调查发现，数学性别刻板印象与数学学习焦虑正相关。数学性别刻板印象程度越高，其数学焦虑感越强，数学学习投入水平越低。女生尤其容易受负面刻板印象的影响，担心自己的表现会印证“女孩数学不好”的刻板标签。而男孩则面临更大的表现数学好的压力，加剧其学习焦虑。研究人员强调，数学性别刻板印象只是导致数学学习焦虑的众多因素之一。
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86184" target="_blank"&gt;美国卫星市场面临发射危机&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                发射能力曾被视为一个已解决的问题，但美国正面临着日益严重的发射危机。原因是最大的火箭发射提供商 SpaceX 准备淘汰其主力发射火箭 Falcon 9，全面转向下一代火箭 Starship。SpaceX 已经停止销售 2028 年之后的 Falcon 9 商业发射服务，而 Starship 还没有完成测试，尚未开始提供商业发射服务。目前美国有大量积压的卫星等待发射，而没有一家商业发射服务提供商能填补 SpaceX 留下的空白。如果新火箭研发进度滞后，那么发射危机可能会持续更长时间。已有观察人士建议美国政府应将 SpaceX 收归国有，或者至少将其 Falcon 9 业务收归国有。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86174" target="_blank"&gt;甲骨文可能终止了 VirtualBox 项目开发&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光了，没有人能更新官方库了。另一名 GitHub 用户称，甲骨文解雇了整个开发团队，放弃了这个项目。对 VirtualBox Git 活跃度的观察发现，自 9 月底以来，其活跃度出现暴跌。9 月以来的大部分活动都是维护性质的工作，而且几乎是由同一个人完成。VirtualBox 核心负责人兼架构师 Knut St.Osmundsen 已于 10 月离职，不再受雇于甲骨文公司，他在该项目上投入了 24 年时间，如今在一家安全公司工作。另一名负责 VirtualBox 内核模块的工程师于 11 月离职，还有多名项目开发者目前处于寻找新工作阶段。
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86185" target="_blank"&gt;2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元，四倍多于 2025 年，占到了全年被盗加密货币的 83%。区块链分析公司T RM Labs 本周发布的报告指出，截至 12 月 7 日，今年黑客窃取的加密货币总额近 90 亿美元，较去年全年增长了 210%。金额暴涨的主要原因是最大加密货币交易所币安在今年 10 月被盗走 63.6 亿美元——其中半数被追回。朝鲜黑客盗取的加密货币份额一直在稳步上升：从 2020 年的 7% 增长至 2025 年的 63%，今年进一步达到了 83%。即使剔除了币安，朝鲜黑客盗取的加密货币金额仍然高达 10.5 亿美元。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86175" target="_blank"&gt;韩国全民 AI 服务启用第一天故障频发&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86186" target="_blank"&gt;尼安德特人曾用赭石处理兽皮&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。尼安德特人会使用多种骨制工具加工皮革，还会收集赭石。这是考古学家首次发现尼安德特人将这两者结合使用的直接证据。赭石具有抗菌作用，它能形成一层保护膜，延长皮革使用寿命，即便在更新世北欧潮湿的气候条件下，也能防止皮革腐烂或发霉。它还能提供一定的防水性能——对于一件旨在让使用者在真正的冰河时代保温的衣物而言，这一特性非常有帮助。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86176" target="_blank"&gt;超强厄尔尼诺对中国 2027 年的气候意味着什么&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次年出现。对于中国而言，需要关注 2026 年冬季的气温，由于冬季风减弱使得南部地区水汽输送条件改善，在寒潮天气来临时，可能会导致冰冻雨雪灾害。而更大的风险是 2027 年夏季，在超强厄尔尼诺事件的次年，中国长江流域洪涝风险会大幅增加。例如 1982/1983 年、1997/1998 年两次次超强厄尔尼诺事件，都对中国次年的夏季降水产生了重要影响。1983 年和 199 8年，长江流域先后发生严重洪涝。
+                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86187" target="_blank"&gt;欧盟成员国同意启动自己的载人航天项目&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的，但由于预算削减以及美国特朗普政府政策的转变，联合项目现已搁置。这笔拨款代表着为期十年的欧洲载人航天计划的第一阶段。该计划总耗资将达到 100 亿欧元，旨在减少欧洲在载人航天上对美国的依赖，加强欧洲在月球的存在感，为未来开展火星机器人探测任务做准备。欧洲此前从未独立将宇航员送入太空。ESA 局长 Josef Aschbacher 表示这是一个历史性的决定。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;11. &lt;a href="https://www.solidot.org/story?sid=86177" target="_blank"&gt;死亡星系周围仍然有大量气体&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变得足够稠密。但 ALMA 发现，大部分气体都散布在星系外围一片巨大的气体云中。从星系中心算起，这片气体云向外延伸的距离约为恒星分布范围的 40 倍。观测还显示，部分气体似乎正向外流动，韦伯太空望远镜先前也看到一样的迹象。研究团队认为，星系中心的超大质量黑洞可能在活跃时把大量气体推向外围，使星系内一时缺少能形成新恒星的原料。
+                &lt;strong&gt;11. &lt;a href="https://www.solidot.org/story?sid=86188" target="_blank"&gt;《Squadron 42》将于 6 月 30 日发售&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导开发，试图复兴太空模拟飞行游戏，允许玩家在广袤的宇宙空间内探险，交易和战斗。它于 2012 年在 Kickstarter 上成功众筹，原计划的交付时间是 2014 年。但在 Kickstarter 众筹结束后，开发团队继续在官方网站上进行募资，许多募资其实就是销售游戏内的虚拟物品如各种型号的飞船。和多人网游《星际公民》一样，单机战役《Squadron 42》的交付时间也不断延期，2024 年宣布将于 2026 年发布，但前不久以避开 GTA6 为由延期到 2027 年第二季度。《Squadron 42》据称游戏时长将达到 30-40 小时，游戏内容包含太空战斗和 FPS 射击。《星际公民》已筹集 10.9 亿美元，是至今为止开发费用仅次于 GTA6 的第二昂贵游戏。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-16</guid><pubDate>Wed, 16 Dec 2026 04:08:50 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-16</guid><pubDate>Wed, 16 Dec 2026 19:18:24 +0000</pubDate></item></channel></rss>
