@@ -1,62 +1,38 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Thu, 17 Dec 2026 15:38:37 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月17日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Fri, 18 Dec 2026 15:37:21 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月18日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86188" target="_blank"&gt;《Squadron 42》将于 6 月 30 日发售&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导开发，试图复兴太空模拟飞行游戏，允许玩家在广袤的宇宙空间内探险，交易和战斗。它于 2012 年在 Kickstarter 上成功众筹，原计划的交付时间是 2014 年。但在 Kickstarter 众筹结束后，开发团队继续在官方网站上进行募资，许多募资其实就是销售游戏内的虚拟物品如各种型号的飞船。和多人网游《星际公民》一样，单机战役《Squadron 42》的交付时间也不断延期，2024 年宣布将于 2026 年发布，但前不久以避开 GTA6 为由延期到 2027 年第二季度。《Squadron 42》据称游戏时长将达到 30-40 小时，游戏内容包含太空战斗和 FPS 射击。《星际公民》已筹集 10.9 亿美元，是至今为止开发费用仅次于 GTA6 的第二昂贵游戏。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86200" target="_blank"&gt;男子从电竞酒店盗窃逾 70 根内存条&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                湖北宜城警方破获了一起盗窃电竞酒店电脑内存条案件。因为 AI 热导致内存短缺，目前市场上内存价格几乎称得上天价。报道称，宜城市公安局龙头派出所接到辖区某电竞酒店负责人报警，称店内多台电脑内存条被盗。接警后，民警立即赶赴现场核查。通过调取酒店后台记录，民警发现自 10 月 18 日起，这家电竞酒店多台电脑陆续出现异常。嫌疑人作案手段隐蔽，每次只拆下一根内存条，电脑仍能正常开机使用，导致其盗窃行为长期未被察觉。直至后台发出异常预警，电竞酒店才发现共有 44 台电脑的内存条被盗。办案民警随即梳理线索，发现一名男子多次在酒店开房入住，形迹可疑。经进一步追踪比对，民警迅速锁定嫌疑人信息。警方果断出击，将犯罪嫌疑人魏某抓获。到案后，魏某对其犯罪事实供认不讳。据犯罪嫌疑人交代，他在刷短视频时了解到当前二手内存条牟利空间大，遂心生贪念，动起了盗窃再转卖的歪脑筋。自今年 10 月以来，魏某先后在 3 家电竞酒店盗走电脑内存条 70 余根。除警方追回的 20 根电脑内存条外，其余电脑内存条均被魏某通过线上交易平台卖出，魏某从中非法获利 4 万余元。目前，魏某因涉嫌盗窃罪已被公安机关依法刑事拘留，案件正在进一步办理中。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86189" target="_blank"&gt;安娜的档案宣布终止运营&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                影子图书馆安娜的档案的运营者在服务器疑被执法部门扣押之后宣布终止运营。网站运营者在一则声明中称：他们目前无法访问服务器，但团队成员一切都安好，在失去了对服务器和数据的访问后他们无法再继续运营，这可能意味着安娜档案（Anna's Archive）的结束。对于用户的捐款，他们也失去了对资金账号的访问权限，手上还有少许资金，将用于数据的长期保存工作。他们无法退还任何捐款，如果未来能恢复运营，将尽最大努力履行对现有会员的承诺。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86201" target="_blank"&gt;英国手语新增 100 个 AI 相关词汇&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词汇。新增词汇有助于聋人群体参与探讨 AI 及其相关风险，更充分参与相关讨论。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86190" target="_blank"&gt;2024 年全球火灾导致大气 CO2 浓度飙升&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                一项新研究表明，2024 年全球火灾产生的二氧化碳（CO2）排放引发了地球大气 CO2 出现此前已有记录且前所未有的激增。这项研究表明，气候驱动的火灾增加——尤其是在南美洲热带地区——抵消了二十年来森林砍伐相关的排放下降。2024 年全球地表年平均气温飙升，为世界各地的野火创造了合适的条件。尽管同年化石燃料排放保持相对平稳，但大气 CO2 的增长率却骤升。研究表明，极端高温引发的全球火灾所导致的陆地 CO2 通量正是大气 CO2 浓度增长率上升的驱动因素。南美洲热带地区——包括亚马孙盆地——火灾产生了逾 766 太克的碳，创下了该地区自 2000 年以来的最高排放水平。这一增加抵消了过去二十年该区域森林砍伐减少而带来的碳排放下降。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86202" target="_blank"&gt;Google 开始限制向非登陆用户展示搜索结果&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Google 开始对未登陆的桌面用户限制展示搜索结果，未登陆用户只能查看搜索结果的前三页，如果想要查看更多结果则需要登陆以验证是不是人类。此举被认为是遏制 Web 抓取行为。Google 的限制针对的是搜索结果的页数，而不是搜索结果数，直接点击第四页就会弹出登陆要求。无论是隐私模式还是访客模式，以及无论是 Chrome 还是 Mozilla Firefox，该限制都会触发。目前该限制只对桌面端启用，移动端尚未受影响。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86191" target="_blank"&gt;Google 将允许美国学校退出 AI Mode&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，它已同意支付 10 亿美元，同时允许家长和学校禁用搜索功能中的 AI Mode 和 AI Overviews，家长同时也将有权禁用其 AI 聊天机器人 Gemini。FTC 指控 Google 未经家长同意以误导性方式向 13 岁以下儿童推送 Gemini 服务。Google 官方博客在一份声明中表示，K-12 学校的管理员可以选择一种不包含   AI Mode、AI Overviews 或 Google Lens 功能的搜索版本。Phillips 在博文中表示：我们明确听取了教育工作者、家长和政策制定者的意见，了解到学校和家庭希望在学生使用 AI 产品时拥有更多的控制权。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86204" target="_blank"&gt;加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。警方还发现了第二辆被盗卡车，有两人遭到逮捕。警方正在判断这起盗窃案是否属于一起更大规模犯罪计划的一部分，以及是否还有其他人涉案。被捕的两名嫌疑人分别是 25 岁的 Amrinder Singh 以及 36 岁的 Partap Rana Bhanu。由于英伟达芯片价格昂贵且供不应求，此类盗窃案频繁发生，警方为此成立了一个专门的工作组 Inland Empire Cargo Theft Task Force。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86192" target="_blank"&gt;LG 电视固件包含针对评测网站的特别优化&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                电视评测网站 RTINGS 发现 LG、海信和 TCL 的固件中包含 RTINGS 相关内容，引发了电视机制造商修改代码以在 RTINGS 的基准测试中表现更好，但并没有改进真实使用场景下性能的疑问。特定优化被认为与抖动相关：电视视频的 fps 通常是 25，而电视机的刷新率通常是 60 Hz 的倍数，无法被 25 整除，播放此类内容时会出现帧显示时长不一致，导致画面抖动产生不流畅感觉。LG 电视固件被发现包含了一段代码 RTINGS pattern(%u) 25to60(%u) 5554(%u)，当 RTINGS 使用标准的抖动测试程序测试 LG G6 时，电视会调整视频帧节奏减少在 60 Hz 下播放 25 fps 内容时产生的抖动。LG 的改动只针对测试并没有改善实际的抖动性能，也就是它是为了应付测试。在被 RTINGS 发现之后，LG 已经更新了电视固件，移除了 RTINGS 相关代码，改进了真实的抖动性能。对于海信电视固件中的 RTINGS 相关代码，海信回应称是工程注释，并非是某种针对性优化的激活开关。TCL 尚未做出回应。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86205" target="_blank"&gt;Windows 11 KB5135566 问题可能需要用户重新安装操作系统&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要用户重新安装操作系统。该问题影响运行 Windows 11 24H2 及更高版本的设备。微软表示，受影响设备可以首先尝试通过 Windows Update 自动修复。如果无法通过自动修复解决问题，用户可能需要重新安装 Windows。微软表示它计划在未来的更新中修复该问题，但未给出具体时间表。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86193" target="_blank"&gt;中国碳排放预计十年来首次下降&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。能源与清洁空气研究中心也预计，除非年底煤炭使用量激增，否则中国今年的碳排放量将有所下降。全球碳计划数据显示，中国上一次年度碳排放量下降是在 2016 年，当时中国经济增速降至 25 年来最低水平，并着手重整煤炭行业，加快发展清洁能源。中国去年由化石燃料等产生的二氧化碳排放量基本持平。能源与清洁空气研究中心等机构估算，中国今年前三季度的二氧化碳排放量下降约 0.5%。电力和交通运输领域的能源转型是推动中国碳排放量下降的两大因素。自 2020 年以来，中国新增风电和太阳能发电装机容量约 16 亿千瓦，超过美国所有发电设施的总装机容量。今年上半年，中国煤电发电量占全国总发电量的比重也首次降至五成以下。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86206" target="_blank"&gt;Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金用于支持独立研究人员通过实验进行验证。每个获批项目将获得 12 万美元的初始资助资金，以及 10 万美元的 Claude 使用额度。研究人员如果能在六个月内公开分享其研究进展，有资格申请额外资金。相关猜想涵盖细菌、病毒、真菌、植物和动物等，部分猜想挑战了现有的生物学教科书。如 Claude 发现有证据显示部分生物体以五个或八个碱基为一组读取 DNA，而现有的理论认为 DNA 是以三个碱基一一组读取。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86194" target="_blank"&gt;2.3 万年前埋在法国的女性携带了西伯利亚的 DNA&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                研究人员测序了在法国发掘出的六具古代人类遗骸的基因组，意外发现其中一位女性有西伯利亚的血统。这位女性生活在 2.3 万年前的法国 Cuzoul de Vers。一位生活在 2.4 万年前、西伯利亚贝加尔湖附近 Mal’ta 遗址发现的人类遗骸携带有相似的西伯利亚血统。两地相距 6900 公里。这一发现表明，两个生活在相距数千公里的人类族群曾在东欧相遇，他们的后代后来去了法国。这一发现凸显出冰河时代人类的非凡韧性，他们完成了数千公里的迁徙，而这一迁徙过程可能仅在几代人之内便已完成。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86195" target="_blank"&gt;英国计划向每户家庭每年征收 150 英镑以资助 BBC&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                英国政府计划从 2028 年起，用对每户家庭每年征收 150 英镑取代沿用了几十年的 BBC 电视牌照费制度。无论居民是否收看 BBC 节目，均需缴纳此费用。该提案将使 2300 万户家庭的年度支出从目前的 180 英镑降至 150 英镑。BBC 是英国最大的媒体机构，通过电视、广播和数字平台提供新闻、体育及娱乐内容。研究显示，它是英国民众最信赖的新闻来源，但同时也常成为政治博弈的焦点，被指责新闻报道未能做到公正客观。BBC 的主要资金来源是电视牌照费，由所有收看 BBC 内容的家庭缴纳。随着越来越多的人表示只观看商业流媒体平台的按需内容，缴纳电视牌照费的家庭数量正在减少。2016-2024 年间电视牌照费下降了四分之一。这导致 BBC 面临日益沉重的财务压力。为在 2028 年前节省 5 亿 英镑开支，BBC 近期采取了裁员和削减节目的措施。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86196" target="_blank"&gt;几乎没多少人吃了足够的水果&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                多吃水果是健康建议中最少引起争议的一项，但根据发表在《The Lancet Public Health》期刊上的一项分析，没有多少人真正做到多吃水果。对全世界 204 个国家和地区的饮食情况的分析发现，每天水果摄入量达到 345 克的成年人比例不足 1%。水果摄入不足是导致健康寿命损失的主要饮食因素，其影响超过了盐分摄入过量。研究人员收集了 418 个来源的数据，利用这些数据估算了 1990-2023 年间全球 25 岁以上成年人在 15 种饮食因素方面的摄入情况。结果显示，水果摄入不足导致了4790万个健康生命年的损失，排在其后的是钠摄入过多（3830万个健康生命年）和全谷物摄入不足（3170 万个健康生命年）。平均每日水果摄入量在不同地区差异巨大，南亚地区仅为 27.7 克，而加勒比地区则为 219.9 克，但仍然未达到建议摄入量。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86197" target="_blank"&gt;Adobe 为其应用加入生成式 AI 关闭开关&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上个月《纽约时报》因担心摄影师可能不小心使用生成式 AI，要求摄影师不要升级到 Photoshop 2027。生成式 AI 开关已提供给 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1。Illustrator 和 InDesign 以及 Premiere 和 After Effects 也将在未来几个月提供该选项。Adobe 应用仍然默认启用生成式 AI 功能。Generative Fill 已是 Photoshop 最常用的五大功能之一，Lightroom 用户近三分之一在编辑工作流程中会用到生成式 AI。部分摄影师乐于使用 AI 工具，但新闻摄影师等则无法使用，且必须避免因意外而触发生成式 AI 操作。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-17</guid><pubDate>Thu, 17 Dec 2026 15:38:37 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-18</guid><pubDate>Fri, 18 Dec 2026 15:37:21 +0000</pubDate></item></channel></rss>
