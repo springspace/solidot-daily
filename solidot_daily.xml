@@ -1,62 +1,38 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Mon, 21 Dec 2026 18:39:57 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月21日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Tue, 22 Dec 2026 16:30:07 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月22日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86217" target="_blank"&gt;Linux 7.4 释出&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Linus Torvalds 在内核邮件列表上宣布释出 Linux 7.4。该版本创下了多个记录：包含了来自近 3,500 名贡献者的近 24,000 个非合并变更集，其中逾千开发者是首次贡献。主要新特性包括：io_uring 支持通过 DMA-BUF 接口和块设备交换数据，允许利用 io_uring 将数据直接从 GPU 发送到块设备，无需将任何数据复制到主内存，对 AI 等领域有应用价值；AMD GPU 默认启用 HDMI 2.1；close_range()新选项；sched-ext 调度器支持惰性抢占和代理执行，虚拟机调度支持偷时（steal-time）机制；改进 BPF 程序的循环验证；TCP ROCCET 拥塞控制算法；等等。更多可访问 KernelNewbies 7.4 页面。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86227" target="_blank"&gt;2026 年度汉字是“智”&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、国际词。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86218" target="_blank"&gt;MIT 研究显示能从太空监视 AI 数据中心的污染排放&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。Colossus 2 于 2026 年 1 月投入运营，主要依靠安装在拖车上的临时天然气轮机供电。研究团队对比了该设施启用前后的卫星观测数据，利用现有发电厂的测量数据对估算结果进行了校准。结果十分显著。设施投入运营后，排放量持续上升，平均每小时氮氧化物排放量达到约 870 公斤。8 月的估算值最高达到每小时 1250 公斤。氮氧化物（NOx）会促成雾霾和近地面臭氧的形成，加剧酸雨，并可能导致呼吸系统和心血管疾病恶化。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86228" target="_blank"&gt;OpenWrt 25.12.7 释出修复高危漏洞&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                面向路由器的发行版项目 OpenWrt&amp;nbsp; 释出了 v25.12.7，该版本修复了多个安全问题，其中包括一个高危漏洞。该漏洞位于 uHTTPd web server 中，允许任何能访问 Web 界面的人无需身份验证以 root 权限执行命令。OpenWrt 的默认防火墙设置会阻止从 WAN 访问 uHTTPd，但任何能访问 LAN 或其它可连接至该 Web 界面的网络用户以 root 权限执行命令。开发者建议用户尽快更新。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86219" target="_blank"&gt;逾 74 万唐吉诃德客户信息泄漏&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。姓名约有 26 万条，电子邮箱地址约有 12 万条。信用卡号码为 547 条，但安全码和有效期未外泄。护照号码为 169 条，不包括面部照片。银行账户号码为 582 条。该公司 16 日发现非法访问后，关闭了服务器并阻断异常通信。公司表示将逐一联系受影响的顾客。&amp;nbsp;
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86229" target="_blank"&gt;Anthropic 对模型的安全限制引发广泛争议&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。过去几天，有人针对 Anthropic 提出了一个新的开放源代码许可证—— MIT + NO CLAUDE 或 MITNC-1.0，也就此不允许 Anthropic 使用相关代码。这种许可证主要是表达一种反对 Anthropic 的立场。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86220" target="_blank"&gt;中国向 WHO 通报中东呼吸综合征病例&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                中国向 WHO 通报了三例中东呼吸综合征病例（MERS-CoV）感染确诊病例，其中一例死亡。三例病例均在新疆乌鲁木齐确诊，是中国自 2015 年以来首次报告的中东呼吸综合征病例。三名患者的年龄均超过 50 岁，患有基础疾病。中东呼吸综合征是一种由中东呼吸综合征冠状病毒引起的病毒性呼吸道疾病，2012 年在沙特阿拉伯和约旦首次发现。典型的中东呼吸综合征症状包括发烧、咳嗽和呼吸急促，通常会导致肺炎。大约 70% 的新型或新出现病原体来自动物，包括可以在骆驼和人类之间传播的中东呼吸综合征冠状病毒。三名感染者均未报告曾接触中东呼吸综合征患者、骆驼或骆驼相关产品。一名 79 岁女子因严重基础性疾病和出现多种严重并发症，经抢救无效死亡。乌鲁木齐市于 11 月 30 日起全面排查风险、强化监测评估、开展流行病学调查、落实预检分诊等工作，截至目前无新增病例，所有密切接触者健康监测均无异常。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86230" target="_blank"&gt;Meta 被控上传了 82 TiB 安娜的档案盗版书库&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。原告在法庭动议中指出，Meta 一度动用了逾 2000 台 AWS 服务器从事 torrenting 活动。原告们认为，Meta 除了直接侵权外还通过做种协助侵权，该公司理应承担相应的法律责任。原告递交法庭动议的当天，安娜的档案因某种执法行动宣布关闭。Meta 需要在 1 月 12 日前作出回应。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86221" target="_blank"&gt;因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透到办公用的 Linux 机器。而这台 Linux PC 缺乏安全防护工具。在窃取了这名开发者的 GitHub 身份令牌之后，攻击者于 11 月 17 日下载私有库代码。两天后成功将恶意代码部署到生产环境。恶意代码在生产环境中运行了 24 分钟，随后 1Password 回滚了受影响的后端服务。在此时间内入侵者窃取了客户姓名、电子邮件地址、账户元数据，以及部分用于账户恢复和邀请邮件中的令牌。1Password 表示未发现密码库被访问或下载的证据，而被窃取的数据无法单独用于访问客户账户。作为对这次安全事件的回应，1Password 宣布将移除公司内部使用的所有 Linux 设备。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86231" target="_blank"&gt;EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。本月早些时候，Google 同意支付 10 亿美元和解 FTC 的一项指控，Google 被控欺骗性的向儿童推广其 AI 服务 Gemini。作为和解的一部分，Google 同意为学校提供退出 AI 功能的选项。EFF Director of Open Access and Tech Community Engagement Roy Mir 表示 Just the Links 已被部分学校和图书馆安装在设备上。Just the Links 利用了微软 Bing 官方提供的方案——自动在搜索网址后面添加 &amp;amp;noAI=1 参数；Google 的方案则是用户发现的——在搜索网址后面添加 &amp;amp;tbs=1 参数。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86222" target="_blank"&gt;为解决网络攻击风险孟加拉国众多银行暂停服务&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                为解决网络攻击风险，孟加拉国银行 Sonali Bank、Agrani Bank、Rupali Bank、Bangladesh Development Bank (BDBL)、City Bank、United Commercial Bank (UCB)、Prime Bank、Dutch-Bangla Bank、Eastern Bank、BRAC Bank 以及 Bank Asia 暂停或限制其网银服务。Sonali Bank 于 12 月 17 日发布指令，宣布暂停所有与在线支付相关的服务，要求相关负责人及部门在处理支付交易及相关业务时，采取必要的预防措施。Agrani Bank 在发给其它银行的一份指令中要求，对于 12 月 20 日提交清算的、由该行开出的所有常规金额支票，应执行停止支付指令。据报道，BDBL 银行至少有 6 个客户账户遭到网络攻击，其中一个账户被盗取了 100 万孟加拉塔卡，相当于 8000 美元。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86232" target="_blank"&gt;ShinyHunters 成员被控雇凶杀人&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，他们都是法国公民，在 2025 年 6 月被捕。Van der Stap 有过前科，曾在 2023 年定罪，他当时承认过着双重生活，以 Umbreon 为名从事黑客活动，而明面上则担任着一家初创公司软件工程师，还是一家非营利安全研究组织的志愿者。他在 2023 年被判四年监禁一年缓刑。2026 年 9 月再次遭到逮捕。荷兰检方指控他在 2025 年 3 月至 2026 年 9 月期间担任了 ShinyHunters 的头目。检方进一步指控称，2026 年 9 月 10 日至 13 日期间，他曾试图雇凶谋杀 El Mainy 以及调查该组织的前 Google 安全研究员 Austin Larsen。他向潜在的行凶者提供了目标人物的照片，承诺支付报酬。他在法庭上否认了雇凶杀人指控，声称那些威胁言论不能当真，声称自己只在打零工帮助维护 ShinyHunters 服务器以换取比特币报酬。他承认持有价值逾 1500 万欧元的数字货币。ShinyHunters 是通过其 Telegram 账号于 2025 年 8 月发布雇凶杀人信息，对每个目标开价 1 比特币——当时比特币的价值逾 10 万美元。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86223" target="_blank"&gt;Meta 将监视 Muse 用户的会话&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推荐。也就是 Meta 要监视用户的 Muse 会话来精准广告投放。该功能对现有用户默认关闭，但对新用户默认启用。Meta 表示用户可以浏览、编辑其兴趣的摘要。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86224" target="_blank"&gt;AI 辅助论文中的引用错误在 2026 年显著减少&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。研究人员抽样分析了 16,000 篇论文的 50 万条引用，发现在 2026 年 9 月错误率为每 100 条引用出现 0.51 个错误，与 AI 时代前的水平差不多。与此同时，使用 AI 辅助完成论文的作者则越来越多。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86225" target="_blank"&gt;日本智能手机竞争法生效一年之后佣金下降&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。JFTC 称数千万台 iPhone 和 Android 设备曾向用户弹出选择界面，要求其设定默认浏览器或搜索引擎。2026 年 9 月，该机构对约 4000 名智能手机用户进行了调查。报告分别统计了完成选择的用户情况，结果显示切换率约为 4%。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86226" target="_blank"&gt;darktable 5.8.0 释出&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-21</guid><pubDate>Mon, 21 Dec 2026 18:39:57 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-22</guid><pubDate>Tue, 22 Dec 2026 16:30:07 +0000</pubDate></item></channel></rss>
