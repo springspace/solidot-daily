@@ -1,38 +1,56 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Tue, 22 Dec 2026 16:30:07 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月22日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 23 Dec 2026 16:19:56 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月23日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86227" target="_blank"&gt;2026 年度汉字是“智”&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、国际词。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86233" target="_blank"&gt;研究人员开发出最节能的大模型&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器学习（neuromorphic machine learning）取代矩阵乘法，同时减少了内存开销，能将信息压缩到一个紧凑空间内。大模型运作在英特尔的 Loihi 2 芯片上，功耗 2.5 瓦，人脑的功耗大约为 20 瓦，该模型的能效比人脑高出约 8 倍，比 ChatGPT 之类模型高出 2000 多倍。该大模型有 3.7 亿参数、13 亿参数和 27 亿参数三种规模。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86228" target="_blank"&gt;OpenWrt 25.12.7 释出修复高危漏洞&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                面向路由器的发行版项目 OpenWrt&amp;nbsp; 释出了 v25.12.7，该版本修复了多个安全问题，其中包括一个高危漏洞。该漏洞位于 uHTTPd web server 中，允许任何能访问 Web 界面的人无需身份验证以 root 权限执行命令。OpenWrt 的默认防火墙设置会阻止从 WAN 访问 uHTTPd，但任何能访问 LAN 或其它可连接至该 Web 界面的网络用户以 root 权限执行命令。开发者建议用户尽快更新。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86234" target="_blank"&gt;化学家将空气中的二氧化碳转变为可回收塑料&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加压，且能直接从空气中捕获二氧化碳。当塑料不再被需要时，只需通过简单的浸泡处理，就能将其中固定的二氧化碳转化为石灰石。这种塑料依靠名为盐桥（salt bridge）的静电相互作用结合起来，使用胺（amines）和胍（guanidines）两种含氮分子合成。这种塑料暂时还无法取代现有塑料，原因是其强度较低容易断裂。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86229" target="_blank"&gt;Anthropic 对模型的安全限制引发广泛争议&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。过去几天，有人针对 Anthropic 提出了一个新的开放源代码许可证—— MIT + NO CLAUDE 或 MITNC-1.0，也就此不允许 Anthropic 使用相关代码。这种许可证主要是表达一种反对 Anthropic 的立场。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86235" target="_blank"&gt;SpaceX 首次成功回收 Starship 的两级&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 Starbase 对齐，然后启动 6 台 Raptor 引擎中的一台执行离轨点火重新进入大气层，之后它会调整方向飞往 Starbase，靠近目标之后会切换到垂直姿态，缓慢飞行到发射塔机械臂之间。Ship 43 悬停于空中时，机械臂会合拢将其接住，随后彻底关闭系统。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86230" target="_blank"&gt;Meta 被控上传了 82 TiB 安娜的档案盗版书库&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。原告在法庭动议中指出，Meta 一度动用了逾 2000 台 AWS 服务器从事 torrenting 活动。原告们认为，Meta 除了直接侵权外还通过做种协助侵权，该公司理应承担相应的法律责任。原告递交法庭动议的当天，安娜的档案因某种执法行动宣布关闭。Meta 需要在 1 月 12 日前作出回应。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86236" target="_blank"&gt;任天堂发布《塞尔达传说》真人版的首支预告片&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                任天堂发布了与索尼影业合作制作《塞尔达传说》真人版电影的首支预告片。电影制作人为任天堂的传奇设计师宫本茂以及漫威工作室创始人 Avi Arad，导演为执导过《移动迷宫》三部曲的 Wes Ball，编剧为《侏罗纪世界》三部曲的 Derek Connolly。电影主角塞尔达公主由 Bo Bragason 饰演，林克由 Benjamin Evan Ainsworth 饰演，预告片公布了其他多名角色的扮演者——Uli Latukefu 饰演 Ganondorf，Dichen Lachman 饰演 Impa，Sam Neill 饰演 King Rhoam ，Simon Helberg 饰演 Beedle。预告片展现了《塞尔达传说》故事发生地海拉鲁，相关场景取材自多部《塞尔达传说》游戏，包含了《时之笛》、《旷野之息》、《王国之泪》等作品的元素。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86231" target="_blank"&gt;EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。本月早些时候，Google 同意支付 10 亿美元和解 FTC 的一项指控，Google 被控欺骗性的向儿童推广其 AI 服务 Gemini。作为和解的一部分，Google 同意为学校提供退出 AI 功能的选项。EFF Director of Open Access and Tech Community Engagement Roy Mir 表示 Just the Links 已被部分学校和图书馆安装在设备上。Just the Links 利用了微软 Bing 官方提供的方案——自动在搜索网址后面添加 &amp;amp;noAI=1 参数；Google 的方案则是用户发现的——在搜索网址后面添加 &amp;amp;tbs=1 参数。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86237" target="_blank"&gt;国际空间站冷却泵故障，将执行紧急太空行走更换&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                国际空间站有两套冷却液循环管路系统，本周一（12 月 21 日）其中之一 Loop B 发生故障，重启该系统冷却泵的尝试未获成功。Loop A 目前工作正常。但失去 Loop B 意味着空间站冷却系统失去了冗余，一旦 Loop A 也发生故障，空间站上的宇航员将需要紧急撤离。冷却液循环管路对空间站运行至关重要，因为国际空间站处于真空太空环境中，无法通过其它方式散热。NASA 周二透露它计划执行最多三次太空行走任务去更换冷却泵。第一次太空行走定于 12 月 24 日 12:00 UTC，宇航员 Anil Meno 和 Joshua Kutryk 将安装跳线电缆，移除流体管路连接和电缆，为安装备用冷却泵做好准备。12 月 26 日安装备用泵。如果还有后续工作将在 12 月 29 日再进行一次太空行走。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86232" target="_blank"&gt;ShinyHunters 成员被控雇凶杀人&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，他们都是法国公民，在 2025 年 6 月被捕。Van der Stap 有过前科，曾在 2023 年定罪，他当时承认过着双重生活，以 Umbreon 为名从事黑客活动，而明面上则担任着一家初创公司软件工程师，还是一家非营利安全研究组织的志愿者。他在 2023 年被判四年监禁一年缓刑。2026 年 9 月再次遭到逮捕。荷兰检方指控他在 2025 年 3 月至 2026 年 9 月期间担任了 ShinyHunters 的头目。检方进一步指控称，2026 年 9 月 10 日至 13 日期间，他曾试图雇凶谋杀 El Mainy 以及调查该组织的前 Google 安全研究员 Austin Larsen。他向潜在的行凶者提供了目标人物的照片，承诺支付报酬。他在法庭上否认了雇凶杀人指控，声称那些威胁言论不能当真，声称自己只在打零工帮助维护 ShinyHunters 服务器以换取比特币报酬。他承认持有价值逾 1500 万欧元的数字货币。ShinyHunters 是通过其 Telegram 账号于 2025 年 8 月发布雇凶杀人信息，对每个目标开价 1 比特币——当时比特币的价值逾 10 万美元。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86238" target="_blank"&gt;Clint Eastwood 去世，享年 96 岁&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Clint Eastwood 于周二在加州 Carmel 的家中去世，享年 96 岁。他曾是牛仔，也是孤胆英雄与男性阳刚气质的银幕化身。他一路从演员转型为奥斯卡获奖导演，以冷峻、沉稳的影像风格，深入探寻美国社会中浸染着血色与暴力的历史和现实。在好莱坞长达半个多世纪的岁月里，他始终是一位极具标志性的人物。作为演员、导演、制片人，偶尔也为电影创作配乐，他的职业履历堪称辉煌。他的导演风格简洁而凌厉，拍摄时很少反复重拍。他曾表示，自己所做的其实很简单：挑选值得信赖的演员，演员们往往也以出色的表演回馈他的信任，奉献出职业生涯中最精彩的演出。他凭借西部片《不可饶恕》（1992 年）和体育剧情片《百万宝贝》（2004年）分别获得奥斯卡最佳导演奖和最佳影片奖。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-22</guid><pubDate>Tue, 22 Dec 2026 16:30:07 +0000</pubDate></item></channel></rss>
+            
+            &lt;li&gt;
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86239" target="_blank"&gt;法官裁决索尼无需向 PS5 买家退还关税&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                索尼将获得 5 亿美元的关税退款，法官裁定，索尼无需将这笔钱分给多掏了数百美元购买 PS5 游戏机的消费者。去年美国在全球大规模征收关税，索尼等公司据此提高了相关产品的售价。今年 2 月美国最高法院裁决征收关税违法，索尼等公司随后起诉美国政府要求退还关税。而玩家们则随后对任天堂、微软和索尼等公司提起集体诉讼，想要获得部分退还的关税。索尼预计将会获得 5.08 亿美元的关税退款，大部分退款将交给游戏部门。索尼律师表示：“为自愿购买的消费品支付公平的市场价格，不构成法律上可认定的实际损害。”加州北区联邦法官 Charles Breyer 驳回了针对索尼的集体诉讼。法官指出，原告未能证明 PS5 的涨价完全是由关税导致的；而消费者在购买游戏机时，即表示同意按其标价进行交易。没有任何法律依据要求索尼必须向消费者赔偿关税所带来的影响。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86240" target="_blank"&gt;子宫内并非漆黑一片&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。动物研究也表明光线在眼睛发育中发挥重要作用。在最新研究中，新西兰 Waikato 大学团队运用蒙特卡洛模拟进行建模，调查了七种可见光波长，测试了不同的光照方式，甚至还考虑了妊娠早期和晚期不同的身体形态。研究人员称，子宫内的光学环境在夜间与受到外部直接光照时会存在显著差异。胎儿的光线环境基本上是红色的，因为蓝光波长在抵达胎儿所处的深度时基本已完全被吸收。在胎儿所处的深度，波长在 650 纳米左右的红光/橙光的强度约是短蓝光波长的 500 万倍。单层衣物会将光线强度削弱到千分之一。在不穿衣物的情况下，到达胎儿的光线强度相当于晴朗夜晚下月相处于上弦月到满月之间的月光水平。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86241" target="_blank"&gt;循环神经网络又要回来了&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词，从而大幅提升计算速度。它采用了被称为注意力的机制，在生成输出时，更侧重于特定词。这正是 Transformer 论文起名为《Attention Is All You Need》的原因。但注意力机制是有代价的。在处理长上下文时，Transformer 的计算成本非常昂贵，这是因为注意力机制需要计算上下文中每一对 token 之间的关系，尽管它会为某些关系赋予比其它关系更高的权重。新一代循环神经网络模型 State-Space Models(SSMs)的支持者表示，新模型在速度和效率上有显著提升。AI 公司正尝试结合 Transformer 与 SSMs 去构建混合架构。卡内基梅隆大学的计算机科学家 Albert Gu 预测未来会有越来越多的前沿模型或接近前沿水平的模型将会采用这种混合架构。他打比方说， Transformer 就像缓存了所有数据的数据库，能随时回顾之前见过的任何内容；线性模型如 SSMs 则更像大脑，基本上是将所有信息汇集并浓缩成一种状态。当你阅读一本书时，你不会逐字逐句背诵全文，而是形成对书中事件或核心要点的整体印象。SSMs 的运作方式与之类似。这种机制使其在进行通用推理时非常高效，但在引用具体原文时相对较弱。Moonshot 的 Kimi 和阿里巴巴的 Qwen 都使用了混合架构。研究人员推测，顶尖的闭源模型如 Anthropic 的 Claude 和 OpenAI 的 GPT 系列都含有线性层。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-23</guid><pubDate>Wed, 23 Dec 2026 16:19:56 +0000</pubDate></item></channel></rss>
