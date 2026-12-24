@@ -1,56 +1,50 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 23 Dec 2026 16:19:56 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月23日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Thu, 24 Dec 2026 16:10:37 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月24日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86233" target="_blank"&gt;研究人员开发出最节能的大模型&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器学习（neuromorphic machine learning）取代矩阵乘法，同时减少了内存开销，能将信息压缩到一个紧凑空间内。大模型运作在英特尔的 Loihi 2 芯片上，功耗 2.5 瓦，人脑的功耗大约为 20 瓦，该模型的能效比人脑高出约 8 倍，比 ChatGPT 之类模型高出 2000 多倍。该大模型有 3.7 亿参数、13 亿参数和 27 亿参数三种规模。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86243" target="_blank"&gt;泰坦星发现甲亚胺&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                泰坦星是土星最大的卫星，以有浓厚大气层著称，因此被怀疑可能有生命。加州理工学院研究团队报告在其大气中探测到一种与生命起源密切相关的有机分子——甲亚胺。这种有机分子是合成氨基酸和核酸碱基的重要前体。研究表明，即使没有生命参与，泰坦上的化学反应也可能自然生成生命必需的有机物。这一发现为研究地球早期生命起源的化学过程、评估泰坦星的宜居性提供了新线索。研究团队利用位于智利阿塔卡马沙漠的阿塔卡马大型毫米波/亚毫米波阵列（ALMA），对泰坦星大气开展光谱观测。不同分子在不同转动能级之间跃迁时会发出具有特定频率的电磁波，如同各自独有的“指纹”。研究团队据此确认了甲亚胺的存在，其在大气中的含量仅为十亿分之零点一至十亿分之一。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86234" target="_blank"&gt;化学家将空气中的二氧化碳转变为可回收塑料&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加压，且能直接从空气中捕获二氧化碳。当塑料不再被需要时，只需通过简单的浸泡处理，就能将其中固定的二氧化碳转化为石灰石。这种塑料依靠名为盐桥（salt bridge）的静电相互作用结合起来，使用胺（amines）和胍（guanidines）两种含氮分子合成。这种塑料暂时还无法取代现有塑料，原因是其强度较低容易断裂。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86244" target="_blank"&gt;巴基斯坦航天员掌握 1000 个中文专业术语&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                首名进驻中国空间站的外籍航天员、巴基斯坦人穆罕默德·齐尚·阿里上月底完成了为期五天的在轨任务，他本周三出席记者招待会时表示，为适应中国空间站的全中文操作环境，他在升空前掌握了 1000 个中文专业术语，甚至练就了对这些术语的本能反应。他解释，飞船和空间站涉及进出大气层及近地轨道运行等复杂操作，而每一个开关、软件界面，以及语音播报、警告和注意事项提示，全部都是中文。为克服语言障碍，乘组成员共同编制了一份专业词汇表，最初收录了操作飞船和空间站所需的 100 个常用中文专业术语，并以此为基础反复练习。随着训练不断深入，词汇表收录的术语从 100 个增加至 1000 个。阿里说，正式执行任务前，他已能熟练掌握每一个术语，甚至形成了本能反应。与此同时，中国航天员也通过同样的方式不断提高英语水平。阿里说，这种相互学习、共同进步的方式贯穿了整个任务过程。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86235" target="_blank"&gt;SpaceX 首次成功回收 Starship 的两级&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 Starbase 对齐，然后启动 6 台 Raptor 引擎中的一台执行离轨点火重新进入大气层，之后它会调整方向飞往 Starbase，靠近目标之后会切换到垂直姿态，缓慢飞行到发射塔机械臂之间。Ship 43 悬停于空中时，机械臂会合拢将其接住，随后彻底关闭系统。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86245" target="_blank"&gt;微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                微软将于 2027 年 1 月中旬开始询问 Edge 用户是否自愿将密码和浏览记录同步到 AI 工具 Copilot。微软表示密码和浏览记录同步功能启用之后，对于已登录的账户，所选数据（密码、个人信息、设置和浏览记录）将在两个应用之间保持同步。而支付信息不包含在同步范围内。微软表示此举有助于节省时间和提升体验的连续性。举例来说，用户如果询问 Copilot 在亚马逊上搜寻打折的笔记本电脑，虽然在用户 Edge 浏览器中已登录了亚马逊，但 Copilot 不同步数据的话将需要在其浏览窗口再次登录。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86236" target="_blank"&gt;任天堂发布《塞尔达传说》真人版的首支预告片&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                任天堂发布了与索尼影业合作制作《塞尔达传说》真人版电影的首支预告片。电影制作人为任天堂的传奇设计师宫本茂以及漫威工作室创始人 Avi Arad，导演为执导过《移动迷宫》三部曲的 Wes Ball，编剧为《侏罗纪世界》三部曲的 Derek Connolly。电影主角塞尔达公主由 Bo Bragason 饰演，林克由 Benjamin Evan Ainsworth 饰演，预告片公布了其他多名角色的扮演者——Uli Latukefu 饰演 Ganondorf，Dichen Lachman 饰演 Impa，Sam Neill 饰演 King Rhoam ，Simon Helberg 饰演 Beedle。预告片展现了《塞尔达传说》故事发生地海拉鲁，相关场景取材自多部《塞尔达传说》游戏，包含了《时之笛》、《旷野之息》、《王国之泪》等作品的元素。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86246" target="_blank"&gt;AI 公司高管雇佣女巫提供商业指导和魔法服务&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。OpenAI 高管曾聘请 Angelo 根据员工的太阳星座（sun signs，即出生时太阳所处黄道位置）分析团队动态。Angelo 的结论是团队的集体太阳星座是巨蟹座。经历这一切的一名匿名 OpenAI 员工表示现在仍然不知道他们是严肃的还是在搞笑。另一名巫师 Corbin Chamberlin 也证实科技界的精英们在雇佣巫师或女巫。Chamberlin 表示其工作内容可概括为职场灵性指导，具体包括通过占星预测安排重要会议，提供基于直觉的咨询，辅助 HR 决策。他甚至会定期前往帕洛阿尔托（Palo Alto），在 AI 公司的办公室里用鼠尾草举行净化仪式。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86237" target="_blank"&gt;国际空间站冷却泵故障，将执行紧急太空行走更换&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                国际空间站有两套冷却液循环管路系统，本周一（12 月 21 日）其中之一 Loop B 发生故障，重启该系统冷却泵的尝试未获成功。Loop A 目前工作正常。但失去 Loop B 意味着空间站冷却系统失去了冗余，一旦 Loop A 也发生故障，空间站上的宇航员将需要紧急撤离。冷却液循环管路对空间站运行至关重要，因为国际空间站处于真空太空环境中，无法通过其它方式散热。NASA 周二透露它计划执行最多三次太空行走任务去更换冷却泵。第一次太空行走定于 12 月 24 日 12:00 UTC，宇航员 Anil Meno 和 Joshua Kutryk 将安装跳线电缆，移除流体管路连接和电缆，为安装备用冷却泵做好准备。12 月 26 日安装备用泵。如果还有后续工作将在 12 月 29 日再进行一次太空行走。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86247" target="_blank"&gt;数百篇论文包含随机生成的数据&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。这些随机数是基于一个种子通过程序生成，使用相同的种子会生成相同的随机数序列。通常如果种子足够长且复杂，那么生成的随机数会难以猜测出来。但如果你将种子设为 42 之类的简单数字，那么“罪”显而易见。两名科学侦探 Dan Elton 和 Derik Kauffman 展开搜索，旨在发现犯有此类“罪”的论文，他们发现了数百篇声称展现现实世界真实实验数据的论文，但相关数据似乎是通过简单种子如 42、0 或 123 随机生成的。其中一篇论文来自诺奖得主 David Baker 的实验室。此事迫使 Baker 的实验室整个周末都在加班，利用真实数据重新进行相关分析。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86238" target="_blank"&gt;Clint Eastwood 去世，享年 96 岁&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Clint Eastwood 于周二在加州 Carmel 的家中去世，享年 96 岁。他曾是牛仔，也是孤胆英雄与男性阳刚气质的银幕化身。他一路从演员转型为奥斯卡获奖导演，以冷峻、沉稳的影像风格，深入探寻美国社会中浸染着血色与暴力的历史和现实。在好莱坞长达半个多世纪的岁月里，他始终是一位极具标志性的人物。作为演员、导演、制片人，偶尔也为电影创作配乐，他的职业履历堪称辉煌。他的导演风格简洁而凌厉，拍摄时很少反复重拍。他曾表示，自己所做的其实很简单：挑选值得信赖的演员，演员们往往也以出色的表演回馈他的信任，奉献出职业生涯中最精彩的演出。他凭借西部片《不可饶恕》（1992 年）和体育剧情片《百万宝贝》（2004年）分别获得奥斯卡最佳导演奖和最佳影片奖。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86248" target="_blank"&gt;时区如何影响漏洞响应速度&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免周五、周六披露漏洞。这两个日期会扩大不同时区用户之间的响应时间差距。优先选择周一至周四披露漏洞。这些日期在不同地区之间的响应时间差异相对较小。微软选择在周二释出例行安全更新是有道理的，能显著减少部分时区之间的响应差异。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86239" target="_blank"&gt;法官裁决索尼无需向 PS5 买家退还关税&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                索尼将获得 5 亿美元的关税退款，法官裁定，索尼无需将这笔钱分给多掏了数百美元购买 PS5 游戏机的消费者。去年美国在全球大规模征收关税，索尼等公司据此提高了相关产品的售价。今年 2 月美国最高法院裁决征收关税违法，索尼等公司随后起诉美国政府要求退还关税。而玩家们则随后对任天堂、微软和索尼等公司提起集体诉讼，想要获得部分退还的关税。索尼预计将会获得 5.08 亿美元的关税退款，大部分退款将交给游戏部门。索尼律师表示：“为自愿购买的消费品支付公平的市场价格，不构成法律上可认定的实际损害。”加州北区联邦法官 Charles Breyer 驳回了针对索尼的集体诉讼。法官指出，原告未能证明 PS5 的涨价完全是由关税导致的；而消费者在购买游戏机时，即表示同意按其标价进行交易。没有任何法律依据要求索尼必须向消费者赔偿关税所带来的影响。
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86249" target="_blank"&gt;超强厄尔尼诺将于 2027 年 1 月前后达到峰值&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛、印度次大陆、东亚、热带南美洲以及海洋大陆尤为显著；澳大利亚、北美东北部同样大概率气温高于常年。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86240" target="_blank"&gt;子宫内并非漆黑一片&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。动物研究也表明光线在眼睛发育中发挥重要作用。在最新研究中，新西兰 Waikato 大学团队运用蒙特卡洛模拟进行建模，调查了七种可见光波长，测试了不同的光照方式，甚至还考虑了妊娠早期和晚期不同的身体形态。研究人员称，子宫内的光学环境在夜间与受到外部直接光照时会存在显著差异。胎儿的光线环境基本上是红色的，因为蓝光波长在抵达胎儿所处的深度时基本已完全被吸收。在胎儿所处的深度，波长在 650 纳米左右的红光/橙光的强度约是短蓝光波长的 500 万倍。单层衣物会将光线强度削弱到千分之一。在不穿衣物的情况下，到达胎儿的光线强度相当于晴朗夜晚下月相处于上弦月到满月之间的月光水平。
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86250" target="_blank"&gt;荷兰禁售 Meta 智能眼镜&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起将面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86241" target="_blank"&gt;循环神经网络又要回来了&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词，从而大幅提升计算速度。它采用了被称为注意力的机制，在生成输出时，更侧重于特定词。这正是 Transformer 论文起名为《Attention Is All You Need》的原因。但注意力机制是有代价的。在处理长上下文时，Transformer 的计算成本非常昂贵，这是因为注意力机制需要计算上下文中每一对 token 之间的关系，尽管它会为某些关系赋予比其它关系更高的权重。新一代循环神经网络模型 State-Space Models(SSMs)的支持者表示，新模型在速度和效率上有显著提升。AI 公司正尝试结合 Transformer 与 SSMs 去构建混合架构。卡内基梅隆大学的计算机科学家 Albert Gu 预测未来会有越来越多的前沿模型或接近前沿水平的模型将会采用这种混合架构。他打比方说， Transformer 就像缓存了所有数据的数据库，能随时回顾之前见过的任何内容；线性模型如 SSMs 则更像大脑，基本上是将所有信息汇集并浓缩成一种状态。当你阅读一本书时，你不会逐字逐句背诵全文，而是形成对书中事件或核心要点的整体印象。SSMs 的运作方式与之类似。这种机制使其在进行通用推理时非常高效，但在引用具体原文时相对较弱。Moonshot 的 Kimi 和阿里巴巴的 Qwen 都使用了混合架构。研究人员推测，顶尖的闭源模型如 Anthropic 的 Claude 和 OpenAI 的 GPT 系列都含有线性层。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-23</guid><pubDate>Wed, 23 Dec 2026 16:19:56 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-24</guid><pubDate>Thu, 24 Dec 2026 16:10:37 +0000</pubDate></item></channel></rss>
