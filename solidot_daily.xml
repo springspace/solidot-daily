@@ -1,32 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Sat, 26 Dec 2026 15:32:26 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月26日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Sun, 27 Dec 2026 15:54:00 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月27日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86259" target="_blank"&gt;好奇号漫游车创造火星表面运行时长记录&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86266" target="_blank"&gt;EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。目前尚不清楚这第二个文件的具体用途。大部分安全软件目前尚未能正确识别该 .zip 文件为恶意程序。EZTV 不是近期唯一遭到攻击的下载站，Vimm’s Lair、Ziperto 等下载站都遭到了类似的攻击。攻击者被认为使用了自动化工具如 ARTEX。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86260" target="_blank"&gt;Freenet 1.0 释出&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。Freenet 在 2023 年宣布了它的新计划，创建 Web 的完整去中心化替代，从共享硬盘转变成共享计算机，开发中心化服务的去中心化替代，包括消息、社交媒体、电子邮件和电子商务。如今 Freenet 仍然处于实验阶段，但发布 1.0 版本意味着开发者承诺向后兼容，用户可以尝试各种替代如群聊（River）、论坛与图片讨论版（Fora）、游戏如 FreeChess、共享 3D 体素世界（VoxRedux）、协作式像素画布（FreePlace）、加密文件传输（FreeHole）、微博客（Freebird）、搜索工具（clover-search），以及数十个博客和独立出版物。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86267" target="_blank"&gt;施乐打印机被认为能帮助抵御网络攻击而股价上涨&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 21 日，股价跌至 0.76 美元。到 2026 年 12 月 23 日，施乐的股价涨至 1.27 美元。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86261" target="_blank"&gt;孟加拉国麻疹疫情致 1468 人死亡&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据《Emerging Infectious Diseases》上的一项研究，孟加拉国研究人员称临时政府麻疹疫苗接种所针对人群是基于早已过时的 2011 年人口普查数据。此举导致数百万儿童未能接种。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86269" target="_blank"&gt;三省堂年度词是被 AI 超越的 Gyurareru&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动屏幕而疲劳的 sukurōru-zukare，因 AI 而疲劳的 AI-zukare，等等。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86263" target="_blank"&gt;科学家发现幽门螺杆菌天然抗体&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特定抗体能阻止细菌附着在胃黏膜上。基于这一发现，研究团队还开发出一种疫苗，在小鼠实验模型中成功预防了胃癌。感染幽门螺杆菌后，人体血液中会自然产生一类免疫球蛋白G（IgG）抗体。这些抗体能够模拟糖链，与BabA结合，从而阻止幽门螺杆菌黏附在胃黏膜上，使其无法将一种与胃癌发生有关的蛋白质CagA注入胃上皮细胞。既然人体中天然存在，为何还是无法阻止细菌？研究发现，不同个体之间这类阻断抗体的水平最多可相差 100 倍。对全球不同人群的研究显示，这类抗体水平较低的人，患十二指肠溃疡和胃癌的风险更高。研究人员以幽门螺杆菌的黏附蛋白为基础开发了一种疫苗，其中一个关键步骤是提高疫苗中用于触发免疫反应的抗原的稳定性，使其能够更有效地诱导机体产生保护性抗体。在小鼠实验中，接种疫苗的小鼠产生了高水平的阻断抗体，胃部炎症也有所减轻。更引人关注的是，在癌症实验模型中，接种疫苗的小鼠均未发生胃癌。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86270" target="_blank"&gt;SHA-512 的 37 和 38 轮迭代可实现碰撞攻击&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86264" target="_blank"&gt;仓颉输入法发明人朱邦复去世，享年 89 岁&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各界都能免费使用，一生致力于汉字与电脑科技的结合，被誉为中文电脑之父。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-26</guid><pubDate>Sat, 26 Dec 2026 15:32:26 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-27</guid><pubDate>Sun, 27 Dec 2026 15:54:00 +0000</pubDate></item></channel></rss>
