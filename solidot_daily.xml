@@ -1,56 +1,68 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Mon, 28 Dec 2026 19:48:52 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月28日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Tue, 29 Dec 2026 16:58:06 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月29日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86271" target="_blank"&gt;Claude 客户端包含类木马的功能&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行状态等相关的信息，甚至包括计算主窗口里 5 秒内发生了多少次键盘和鼠标事件。Anthropic 工程师 Addy Osmani 通过社交媒体回应了这一发现，声称是针对部分 Claude Desktop 账号进行的测试，目的是帮助识别违反其政策的账号农场以及转售 Claude 访问权限的账号。他表示该功能没有读取用户的聊天记录，该测试目前已经关闭。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86281" target="_blank"&gt;Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 Umber Finch 模块。Anthropic 表示它于 2026 年 12 月 15 日至 27 日期间对不到十分之一的 Free、Pro、Max 和 Ultra 用户进行了欺诈检测测试，该测试未涉及 Team 或 Enterprise 用户，它将删除在这次测试中收集的数据，用户无需采取任何行动——除了在极少情况下，根据隐私政策，法律要求必须保留的数据。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86272" target="_blank"&gt;日本丙午年迷信如何在几十年后产生影响&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60 万人。这种迷信带来了一个意想不到的后果——因为新生儿数量大幅下降，当年出生的人上大学时会面临更低的竞争压力，他们普遍的教育水平会更高，教育水平和健康相关，因此他们的健康状况也会更好。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86282" target="_blank"&gt;Linux Man pages 再次因缺乏资金停止维护&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86273" target="_blank"&gt;阻断一种蛋白质能显著增强免疫系统抗癌能力&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。通过抑制 Ant2 蛋白，研究人员干预了 T 细胞的能量代谢途径，迫使其采取另一种代谢策略。经过改造的免疫 T 细胞能维持更长时间的活性，增殖速度更快，且能更有效锁定并攻击癌细胞。这种转化不一定需要进行基因改造。药物可诱导代谢转变，为未来癌症疗法开发提供了一条更具实际应用前景的途径。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86283" target="_blank"&gt;MIT 工程师将塑料垃圾变成食品原料&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种细菌具有较强的代谢能力，常被用于生物分子合成。通过基因工程改造，研究团队使其能够利用更多类型的二羧酸，包括含 5 个和 7个 碳原子的碳链。这些有机化合物进入细胞后，会参与柠檬酸循环，为细胞提供能量，并转化为合成其他分子的基础原料。团队通过引入不同基因调控细菌代谢，使其能够生产特定营养物质。团队进一步将经过改造的细菌及其营养产物与燕麦、糖等成分混合，制成可食用蛋白棒。不过，该细菌目前尚未获准作为食品原料使用，相关产品进入食品领域前还需经过严格的安全评估，并去除塑料中的染料、重金属等杂质。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86274" target="_blank"&gt;自然网站因网络攻击下线四天&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                全球第二大科研出版商施普林格·自然（Springer Nature）因重大网络攻击，已将其多个出版系统下线，科学期刊、研究论文的访问以及手稿提交服务中断。施普林格·自然 12 月 28 日发布声明称，目前还无法明确所有服务何时能够恢复，包括托管在数据中心和云端的服务仍将不可用。中断始于 12 月 24 日，此次故障影响了包括《自然》（Nature）、SpringerLink 和 BioMed Central 在内的主要出版平台，这些平台托管着全球众多顶级研究期刊。12 月 25 日，施普林格·自然在一份声明中表示，其内部团队正与外部网络安全专家合作，以确定事件范围，但未提供关于事件性质或服务恢复时间的详细信息。施普林格·自然表示，在调查继续进行期间，出于安全考虑已主动暂停了部分系统，并补充说，目前没有证据表明客户数据受到影响。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86284" target="_blank"&gt;时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，睡眠时长通常会在 24-48 小时内恢复，但 REM 睡眠需要更长时间才能恢复。如果向东旅行且跨越多个时区，REM 睡眠需要长达 14 天才能恢复正常。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86275" target="_blank"&gt;巴黎如何减少汽车使用量&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                法国巴黎如今是一座自行车城市。2014 年巴黎有 430 英里的自行车道，很多是与汽车共享车道。今天这一数字增至 930 英里，至少 450 英里有物理隔离设施。巴黎将 200 多条街改为步行街，计划再增加 500 条街。它还取消了逾 7 万个汽车停车位，新增了 18 万个自行车停车位。推动这一转变的一个关键人物是 15 分钟城市理念的提出者 Carlos Moreno。该理念主张在 15 分钟内通过步行或骑行获得各类基础服务。巴黎市内骑行出行的比例已超过了驾车出行，前者为 11.2%，后者为 4.3%。这一切是在短短五年内实现的。巴黎的一大启示是需求并非天然存在，而是需要被创造出来，如果能提供一个安全且有保障的空间，市民会开始骑自行车。如果只是在地面上画条自行车线，人们仍然会继续开车。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86285" target="_blank"&gt;《城市之光》将进入公有领域&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50 年，即 1976 年去世者的作品将进入公有领域。以美国为例，卓别林的《城市之光》、Tod Browning 的《德古拉》、James Whale 的《弗兰肯斯坦》等电影、George S. Schuyler 的《Black No More》、威廉·福克纳的《圣殿》、伍尔夫的《海浪》等书进入公有领域。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86276" target="_blank"&gt;人工钻石颠覆全球钻石行业&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                中国的人工培育钻石正在颠覆全球钻石行业。行业分析师 Paul Zimnisky 称，人工钻石价格比天然钻石便宜 90% -95%，而 10 年前仅便宜 10%。中国的人工培育钻石毛坯产能已占到全球总产能的约 63%。矿业巨头 Anglo American 正寻求出售旗下有 138 年历史的钻石生产商 De Beers——该公司通过营销让钻石成为永恒爱情和奢华的代名词。第三季度 De Beers 的毛钻产量下降 11% 至 680 万克拉，今年前九个月平均售价较去年同期下跌了 37%。河南人工钻石制造商 Jiaruifu Diamond 的创始人 Feng Canjun 称他的三座工厂年产量可达 200 ​​万克拉，10 倍于 2019 年。他表示消费者购买人工钻石不是为了保值而是为了心情愉悦。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86287" target="_blank"&gt;LinkedIn 变成约会平台&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 LinkedIn 在她步入婚姻过程中发挥了一定作用。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86278" target="_blank"&gt;微软将 AI 辅助开发的照片应用称之为 VibePhotos&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。开发者还将两个源文件称为是 VibePhotosUtilities.cpp 和 VibePhotosSqlPool.cpp。微软用 WinUI 3 重构了照片编辑器，但新的图库功能使用的仍然是 Edge WebView2。
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86288" target="_blank"&gt;拒绝退休的 NetBSD&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 386BSD 非官方补丁质量的不满以及难以将补丁合并进上游，他们因此开发了自己的版本，将架构独立性作为优先目标，NetBSD 0.8 于当年 4 月 20 日发布。可移植性（Portability）远不止是让编译器能接受源代码那么简单。不同的处理器采用不同的字节排列顺序，以不同的方式处理内存，通过不同的接口与外围设备通信。NetBSD 对内核进行合理的组织，使文件系统、网络等通用服务代码能在不同平台之间共享，而与具体架构相关的部分负责处理计算机自身的特殊性。NetBSD 宽松的授权让它对需要在其产品底层使用系统软件的制造商极具吸引力。索尼 PS3、PS4 和 PS5 都使用了多种 NetBSD 组件，其中包括 UDF 文件系统驱动。Force10 Networks 的 FTOS 交换机软件基于 NetBSD 构建。理光用它驱动打印机控制器，Internet Initiative Japan 将其作为 SEIL 路由软件的基础。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86279" target="_blank"&gt;科学家识别蜜蜂食物中缺少的营养&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。在这些营养素中，被称为甾醇（sterols）的脂类化合物蜜蜂无法自身合成，必须从食物中获取。当天然花粉匮乏时，养蜂人会提供人工食物，但这些人工食物缺乏蜜蜂所需的特定甾醇组合。研究团队通过基因工程改造了酵母菌 Yarrowia lipolytica，合成精确比例平衡的六种甾醇。实验显示，食用改良酵母的蜂群成功发育至蛹期的幼虫数量最高可达对照组蜂群的 15 倍。
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86289" target="_blank"&gt;主流媒体的评论版面出现越来越多的 AI 生成内容&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》、《金融时报》、《经济学人》和《大西洋月刊》六大媒体发表于 2025 年 9 月 1 日至 2026 年 11 月 19 日之间的 13,743 篇评论文章的分析显示：5.5% 的文章被标记为 AI 或混合（如用 AI 润色），352 篇文章完全由 AI 生成，其中包括 Druckenmiller 的专栏文章。标记为 AI 的比例从 2025 年秋季的 2.1% 上升至 2026 年春季的 4.2%，但近几个月有所下降。《华尔街日报》被标记为完全由 AI 生成的评论文章数量最多，高达 148 篇，占 352 篇的 42%。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86280" target="_blank"&gt;OpenSSH 10.7 释出&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384，并新增了对后量子复合签名 ML-DSA-87 / ECDSA NIST 等的支持。
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86290" target="_blank"&gt;中国在 2026 年完成 99 次发射&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计 2027 年全年航天发射次数将突破 100 次，有效提升中国进出太空的能力。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-28</guid><pubDate>Mon, 28 Dec 2026 19:48:52 +0000</pubDate></item></channel></rss>
+            
+            &lt;li&gt;
+                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86291" target="_blank"&gt;Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            
+            &lt;li&gt;
+                &lt;strong&gt;11. &lt;a href="https://www.solidot.org/story?sid=86292" target="_blank"&gt;世界最大光学望远镜完成首次圆顶半圈转动&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是倒置的。圆顶架设在 36 辆独立的台车上，圆顶底部装有轨道，通过在车轮子上滚动实现转动。180 度的半圈转动耗时约 100 分钟，转动速度为每秒 0.03 度，以便工程师能随时检查并确保各部件运行正常。一旦望远镜投入使用，完成同样的半圈转动仅需 90 秒。
+&lt;p&gt;&lt;/p&gt;
+            &lt;/li&gt;&lt;br/&gt;
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-29</guid><pubDate>Tue, 29 Dec 2026 16:58:06 +0000</pubDate></item></channel></rss>
