@@ -1,68 +1,57 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Tue, 29 Dec 2026 16:58:06 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月29日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Solidot 每日精选日报</title><link>https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml</link><description>将 Solidot 每天几十条资讯浓缩合并为一条</description><atom:link href="https://raw.githubusercontent.com/springspace/solidot-daily/main/solidot_daily.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 30 Dec 2026 19:04:33 +0000</lastBuildDate><item><title>【Solidot 日报】2026年12月30日 资讯汇总</title><description>&lt;h3&gt;今日 Solidot 资讯汇总：&lt;/h3&gt;&lt;hr/&gt;&lt;ul&gt;
             &lt;li&gt;
-                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86281" target="_blank"&gt;Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 Umber Finch 模块。Anthropic 表示它于 2026 年 12 月 15 日至 27 日期间对不到十分之一的 Free、Pro、Max 和 Ultra 用户进行了欺诈检测测试，该测试未涉及 Team 或 Enterprise 用户，它将删除在这次测试中收集的数据，用户无需采取任何行动——除了在极少情况下，根据隐私政策，法律要求必须保留的数据。
+                &lt;strong&gt;1. &lt;a href="https://www.solidot.org/story?sid=86293" target="_blank"&gt;手机平板冰箱电视等 2027 年不再有补贴&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需要更多依靠自身促销、渠道优惠和以旧换新活动维持市场需求。补贴退出之际，中国手机市场已经面临下行压力。中国信息通信研究院数据显示，2026 年 11 月，中国国内市场手机出货量同比下降 30.7%；今年前 11个 月累计出货量同比下降 15.2%。过去两年国补在一定程度上降低消费者购机成本，尤其对中端手机和价格敏感型消费群体形成支撑。补贴退出后，在成本上涨、市场竞争加剧的情况下，手机厂商将面临平衡产品定价、出货规模和利润的压力。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86282" target="_blank"&gt;Linux Man pages 再次因缺乏资金停止维护&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。
+                &lt;strong&gt;2. &lt;a href="https://www.solidot.org/story?sid=86294" target="_blank"&gt;glibc 发现有 26 年历史的无密码本地 root 提权漏洞&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。
+问题的根源是 glibc 对环境变量 OUTPUT_CHARSET 的处理不当，组合其它缺陷，攻击者很容易就能获得 root 权限。使用 glibc 的发行版 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、SUSE 和 Arch 基本都受到影响，安全补丁已在本月初释出。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86283" target="_blank"&gt;MIT 工程师将塑料垃圾变成食品原料&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种细菌具有较强的代谢能力，常被用于生物分子合成。通过基因工程改造，研究团队使其能够利用更多类型的二羧酸，包括含 5 个和 7个 碳原子的碳链。这些有机化合物进入细胞后，会参与柠檬酸循环，为细胞提供能量，并转化为合成其他分子的基础原料。团队通过引入不同基因调控细菌代谢，使其能够生产特定营养物质。团队进一步将经过改造的细菌及其营养产物与燕麦、糖等成分混合，制成可食用蛋白棒。不过，该细菌目前尚未获准作为食品原料使用，相关产品进入食品领域前还需经过严格的安全评估，并去除塑料中的染料、重金属等杂质。
+                &lt;strong&gt;3. &lt;a href="https://www.solidot.org/story?sid=86295" target="_blank"&gt;AI 音乐人在 Spotify 上大量流失听众&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大，有 1 万以上听众的人类音乐人的平均降幅为 19%，只有 2 位人类音乐人的听众数流失了一半甚至更多。AI 音乐的数量比以往任何时候都要多，但听众并没有转移到新的 AI 音乐人。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86284" target="_blank"&gt;时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，睡眠时长通常会在 24-48 小时内恢复，但 REM 睡眠需要更长时间才能恢复。如果向东旅行且跨越多个时区，REM 睡眠需要长达 14 天才能恢复正常。
+                &lt;strong&gt;4. &lt;a href="https://www.solidot.org/story?sid=86296" target="_blank"&gt;原昌宏从围棋中获得 QR 码的灵感&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码。为了能快速读取二维码，首先需要让读取设备知道二维码位于何处。他设想添加标记去指示二维码的位置，方法是寻找一种在常规印刷品中极少出现的比例。在分析了收集的大量印刷品之后，他的团队发现了一个罕见的黑白黑白黑宽度比例——1:1:3:1:1。他使用类似围棋棋盘布局的方法去平衡黑白区域的分布，以及受围棋对弈设计出畸变校正功能。1994 年二维码诞生了。条形码仅能容纳约 20 位数字信息，而二维码则最多可容纳 7089 位数字，或约 1800 个汉字。日本电装公司没有对二维码收取专利费，而是希望通过普及二维码推动其读取设备的销售。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86285" target="_blank"&gt;《城市之光》将进入公有领域&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50 年，即 1976 年去世者的作品将进入公有领域。以美国为例，卓别林的《城市之光》、Tod Browning 的《德古拉》、James Whale 的《弗兰肯斯坦》等电影、George S. Schuyler 的《Black No More》、威廉·福克纳的《圣殿》、伍尔夫的《海浪》等书进入公有领域。
+                &lt;strong&gt;5. &lt;a href="https://www.solidot.org/story?sid=86297" target="_blank"&gt;Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelligence Labs。他在会上反复强调，AI 作为一种技术将取代人类劳动者，可能会对社会造成伤害。“我们将意识到，AI 在赚钱上显然比我们更强。我们简直是蠢货。人类太蠢了。在做生意上 AI 绝对会比人类更胜一筹。”他表示加入 Meta 是因为该公司属于少数几家将掌控全球经济的 AI 实验室之一。他称自己有“不祥的预感”：少数科技巨头将变成一个虹吸管，一点点掏空整个人类社会与经济，就像在吸食骨髓。与其在事后变成一具枯骨，不如加入参与这一人类历史事件。他认为，AI 所创造的巨大财富将促使各国政府转型为福利国家。而在由 AI 主导的社会中，全球民众需要寻找新的方式去确立自身在社会中的价值与地位。在《纽约时报》的报道发表之后，汪滔在社交媒体上为其言论致歉，表示自己是在一个小型私密场合受邀探讨关于 AI 未来的激进设想，《纽约时报》所引用的内容是断章取义。作为 Meta 的首席 AI 官他非常重视 AI 所带来的风险。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86287" target="_blank"&gt;LinkedIn 变成约会平台&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 LinkedIn 在她步入婚姻过程中发挥了一定作用。
+                &lt;strong&gt;6. &lt;a href="https://www.solidot.org/story?sid=86298" target="_blank"&gt;自然网站恢复上线&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几天提供情况更新。其网络安全团队仍在外部专家的支持下继续调查此次事件。这次网络安全事件发生后，施普林格·自然采取了预防性措施，暂时关闭了相关系统和平台，以保护数据和科研信息安全。目前，没有证据表明科研记录受到了影响。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86288" target="_blank"&gt;拒绝退休的 NetBSD&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 386BSD 非官方补丁质量的不满以及难以将补丁合并进上游，他们因此开发了自己的版本，将架构独立性作为优先目标，NetBSD 0.8 于当年 4 月 20 日发布。可移植性（Portability）远不止是让编译器能接受源代码那么简单。不同的处理器采用不同的字节排列顺序，以不同的方式处理内存，通过不同的接口与外围设备通信。NetBSD 对内核进行合理的组织，使文件系统、网络等通用服务代码能在不同平台之间共享，而与具体架构相关的部分负责处理计算机自身的特殊性。NetBSD 宽松的授权让它对需要在其产品底层使用系统软件的制造商极具吸引力。索尼 PS3、PS4 和 PS5 都使用了多种 NetBSD 组件，其中包括 UDF 文件系统驱动。Force10 Networks 的 FTOS 交换机软件基于 NetBSD 构建。理光用它驱动打印机控制器，Internet Initiative Japan 将其作为 SEIL 路由软件的基础。
+                &lt;strong&gt;7. &lt;a href="https://www.solidot.org/story?sid=86299" target="_blank"&gt;监控视频拍到熊本地震断层破裂瞬间&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员拿到了当地居民的监控录像，这也是首次同时拍到地震造成的地表破裂以及伴随而来的震动，让人们能够以前所未有的视角，观察断层破裂附近地震是如何发生的。视频中可见，地表破裂造成土体水平位移约 1.5 米、垂直位移约 1 米。研究人员仔细分析了这段录像、地震监测记录以及野外调查数据，识别出两波独立的震动脉冲。第一波由地下断层破裂引发，持续约 1 秒；数秒之后，破裂抵达地表，触发第二波强烈震动。两则地震视频可从论文支持信息中下载。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86289" target="_blank"&gt;主流媒体的评论版面出现越来越多的 AI 生成内容&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》、《金融时报》、《经济学人》和《大西洋月刊》六大媒体发表于 2025 年 9 月 1 日至 2026 年 11 月 19 日之间的 13,743 篇评论文章的分析显示：5.5% 的文章被标记为 AI 或混合（如用 AI 润色），352 篇文章完全由 AI 生成，其中包括 Druckenmiller 的专栏文章。标记为 AI 的比例从 2025 年秋季的 2.1% 上升至 2026 年春季的 4.2%，但近几个月有所下降。《华尔街日报》被标记为完全由 AI 生成的评论文章数量最多，高达 148 篇，占 352 篇的 42%。
+                &lt;strong&gt;8. &lt;a href="https://www.solidot.org/story?sid=86300" target="_blank"&gt;SpaceX 计划建造月球通信网络&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 288 颗绕月球运行的卫星以及 317 颗位于地月空间之间的卫星。申请文件未披露 Lunarlink 的预计成本或融资方案。SpaceX 表示，Lunarlink 有望在未来几年内降低月球探测任务的成本。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
             
             &lt;li&gt;
-                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86290" target="_blank"&gt;中国在 2026 年完成 99 次发射&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计 2027 年全年航天发射次数将突破 100 次，有效提升中国进出太空的能力。
+                &lt;strong&gt;9. &lt;a href="https://www.solidot.org/story?sid=86301" target="_blank"&gt;哈勃发现一颗正被母星磁虹吸的行星&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
+                NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层最终可能会完全蒸发殆尽，仅剩一个致密的岩石内核。
 &lt;p&gt;&lt;/p&gt;
             &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;10. &lt;a href="https://www.solidot.org/story?sid=86291" target="_blank"&gt;Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            
-            &lt;li&gt;
-                &lt;strong&gt;11. &lt;a href="https://www.solidot.org/story?sid=86292" target="_blank"&gt;世界最大光学望远镜完成首次圆顶半圈转动&lt;/a&gt;&lt;/strong&gt;&lt;br/&gt;
-                欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是倒置的。圆顶架设在 36 辆独立的台车上，圆顶底部装有轨道，通过在车轮子上滚动实现转动。180 度的半圈转动耗时约 100 分钟，转动速度为每秒 0.03 度，以便工程师能随时检查并确保各部件运行正常。一旦望远镜投入使用，完成同样的半圈转动仅需 90 秒。
-&lt;p&gt;&lt;/p&gt;
-            &lt;/li&gt;&lt;br/&gt;
-            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-29</guid><pubDate>Tue, 29 Dec 2026 16:58:06 +0000</pubDate></item></channel></rss>
+            &lt;/ul&gt;</description><guid isPermaLink="false">2026-12-30</guid><pubDate>Wed, 30 Dec 2026 19:04:33 +0000</pubDate></item></channel></rss>
